@@ -106,21 +106,21 @@
 - **可以混合使用**：例如一部分配置收入型基金，一部分配置 S&P 500；也可以先做成长投资，需要现金流时再转向收入型。主讲人自己从一开始就选择收入型，并在不需要现金时再投资。（来源：`What is “Passive Income Investing”？ ｜ My DIY Investing Strategy Explained - Make it your OWN!.srt`；`Recession？! Market Selloff？! ｜ Income vs Growth Investing Compared： Why INCOME WINS During Bad Times.srt`）
 - **投资方式没有唯一正确答案**：他多次表示，适合自己、能让自己安心的方式才重要。（来源：`Why I don’t care about STOCK PRICES as a Passive Income, Dividend Investor ｜ 6 Reasons.srt`）
 
-## 积累阶段配置：收入型 vs. 指数型的动态原则（Jenny 立场）
-## Accumulation-Phase Allocation: Income vs. Index (Jenny's Position)
+## 收入型 vs. 指数型的动态配置原则（Jenny 立场）
+## Dynamic Allocation: Income vs. Index (Jenny's Position)
 
-> 本节记录 Jenny 本人对收入型与指数型配置比例的核心决策原则。信息整理，不是买卖建议。
-> *This section records Jenny's core decision rule for balancing income-oriented and index investments. Information summary, not buy/sell advice.*
+> 本节记录 Jenny 本人对收入型与指数型配置比例及随年龄过渡的核心决策原则。信息整理，不是买卖建议。
+> *This section records Jenny's core decision rule for balancing income-oriented and index investments and transitioning over time. Information summary, not buy/sell advice.*
 
-- **核心原则（Core Principle）**：**收入型与指数型的配置比例，取决于你的主动收入与必须动用的钱（现金流缺口）**。
-  *Income vs. index investment depends on your income and the amount of money you must use (your cash-flow gap).*
+- **核心原则（Core Principle）**：**收入型与指数型的配置比例，取决于你的年龄阶段、主动收入，以及必须动用的钱（现金流缺口）**——并且**随着年龄增长，逐步转向收入型 ETF**。
+  *Income vs. index investment depends on your age/life stage, your income, and the amount of money you must use (your cash-flow gap)—with a gradual transition to income ETFs as you age.*
 - **两条直接判断逻辑（Two Decision Rules）**：
-  - **收入高、现金流缺口小 → 更多配置指数型（成长 / 总回报）**：如果单靠工资已足够覆盖日常开销，纯积累角度下把更多资金甚至 100% 投入宽基指数基金，长期增长效果更好。
-    *Higher income, smaller cash-flow gap → allocate more to index funds (growth / total return): when salary easily covers living expenses, leaning heavily—even up to 100%—into broad index funds produces stronger long-term growth.*
-  - **收入低或必须花的钱多 → 提高收入型仓位来补现金流**：如果工资暂时覆盖不了每月刚性支出（例如信用卡账单、房贷月供），与其少投一点、把钱留在收益率约 3%–4% 的加拿大短期债券或 GIC 里补缺口，Jenny 认为把这部分资金配置到**收入型 ETF（income-oriented ETFs）**、用定期分配覆盖月度缺口往往更划算。
-    *Lower income or higher must-spend expenses → raise the income-oriented share to bridge cash flow: when salary alone doesn't cover fixed monthly bills (such as credit cards or mortgage payments), rather than investing less and holding cash in ~3%–4% Canadian short-term bonds or GICs, Jenny views deploying that capital into **income-oriented ETFs** whose distributions cover the monthly shortfall as often the better choice.*
-- **动态调整，而非固定比例（Dynamic Allocation, Not a Fixed Ratio）**：这一比例不是一成不变的死规则，而是随人生阶段与真实月度现金流需求双向浮动。积累阶段可以偏重指数（例如约 **70%–80% 指数型 + 20%–30% 收入型**）；随着年龄增长或刚性现金流需求上升，可以调高收入型比例；当主动收入增加、现金流缺口缩小时，指数型比例又可以回升。
-  *Dynamic rather than a fixed rule: the split moves in both directions with life stage and real monthly cash-flow needs. During accumulation, you can tilt toward index funds (e.g., roughly **70%–80% index + 20%–30% income**); as age or cash-flow needs rise, raise the income share; when earned income grows and the gap shrinks, shift back toward index.*
+  - **年轻、收入高、现金流缺口小 → 更多配置指数型（成长 / 总回报）**：年轻且单靠工资已足够覆盖日常开销时，纯积累角度下把更多资金甚至 100% 投入宽基指数基金，长期复利增长效果更好。
+    *Younger, higher income, smaller cash-flow gap → allocate more to index funds (growth / total return): when you are younger and salary easily covers living expenses, leaning heavily—even up to 100%—into broad index funds produces stronger long-term growth.*
+  - **随着年龄增长，或收入低、必须花的钱多 → 逐步提高收入型 ETF 权重**：一方面，随着年龄增长、越接近需要靠投资现金流生活的阶段，应逐步提高收入型 ETF 占比（*transition to income ETFs as you age*）；另一方面，在任何阶段，只要工资暂时覆盖不了每月刚性支出（例如信用卡账单、房贷月供），与其少投一点、把钱留在收益率约 3%–4% 的加拿大短期债券或 GIC 里补缺口，Jenny 认为把这部分资金配置到**收入型 ETF（income-oriented ETFs）**、用定期分配覆盖月度缺口往往更划算。
+    *As you age, or when income is lower / must-spend expenses are higher → gradually increase income ETF weight: as you get older and closer to relying on portfolio cash flow, steadily transition toward income ETFs; and at any stage when salary alone doesn't cover fixed monthly bills (such as credit cards or mortgage payments), rather than holding cash in ~3%–4% Canadian short-term bonds or GICs, Jenny views deploying that capital into **income-oriented ETFs** to cover the shortfall as often the better choice.*
+- **动态过渡，而非一刀切（Dynamic Transition, Not All-or-Nothing）**：整体是一个随年龄与现金流需求平滑演进的动态过渡，而不是固定死比例或一次性切换。年轻积累阶段可以偏重指数（例如约 **70%–80% 指数型 + 20%–30% 收入型**）；如果主动收入增加、现金流缺口缩小，指数型比例可以相应回升；而随着年龄增长或必须动用的钱增加，再逐步提高收入型 ETF 权重，稳步完成向现金流组合的过渡。
+  *Dynamic transition, not an all-or-nothing switch: the allocation evolves smoothly rather than staying fixed or flipping overnight. In early accumulation you can tilt toward index funds (e.g., roughly **70%–80% index + 20%–30% income**); if earned income rises and the gap shrinks, the index share can move back up; and as you age or must-spend needs grow, gradually raise the income ETF weight to transition steadily toward a cash-flow portfolio.*
 
 ## 风险与代价
 
