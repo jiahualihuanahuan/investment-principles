@@ -70,8 +70,8 @@
 - **不需要当期收入时全部再投资**：有工资或其他收入的人，可以通过股息再投资计划（DRIP）或手动买入来复利。（来源：`Why I don’t care about STOCK PRICES as a Passive Income, Dividend Investor ｜ 6 Reasons.srt`；`Recession？! Market Selloff？! ｜ Income vs Growth Investing Compared： Why INCOME WINS During Bad Times.srt`）
 - **RRSP 内长期自动再投资**：他设想如果仍是加拿大居民，会把 RRSP 当作长期增长账户，使用 DRIP，并以总回报作为主要选择标准。（来源：`My Income Portfolio & Investing Strategy...If I was STILL a Canadian Resident.srt`；`Recession？! Market Selloff？! ｜ Income vs Growth Investing Compared： Why INCOME WINS During Bad Times.srt`）
 - **再投资同时增加收入和净资产**：增加的份额会带来更多收入，净资产也会随之增长，但他更关注收入增长。（来源：`My $2.1 Million Passive Income Portfolio： How Much do I Reinvest？.srt`；`Why I don’t care about STOCK PRICES as a Passive Income, Dividend Investor ｜ 6 Reasons.srt`）
-- **只保留少量生活现金**：2025 年他说自己不囤积现金，只留约一两个月的生活费；为了减少汇款次数，有时会在巴拿马账户保留两三个月的开支。（来源：`My $2.1 Million Passive Income Portfolio： How Much do I Reinvest？.srt`）
-- **较早时期的说法更绝对**：在衰退专题中，他说自己没有应急金，现金比例为 0%，因为闲置现金不会产生收入。（来源：`Recession Coming？ 8 Points to Remember + 5 Things to Do as a Passive Income Investor.srt`）
+- **应急金与现金口径（以 Jenny 统一标准为准）**：虽然转录稿中主讲人早期曾说不留应急金、2025 年说只留少量短期生活费（来源：`Recession Coming？ 8 Points to Remember + 5 Things to Do as a Passive Income Investor.srt`；`My $2.1 Million Passive Income Portfolio： How Much do I Reinvest？.srt`），**本文档执行口径统一为 3–6 个月生活费的现金应急金**，不采用字幕中“只留几个月”或零现金的做法。
+  *Emergency fund & cash buffer (Jenny's unified standard): although the transcript host previously mentioned holding zero cash or minimal short-term cash, **this strategy standardizes on 3–6 months of living expenses in cash** and does not adopt the transcript's "just a few months" or zero-cash approach.*
 
 ## 税务账户
 
@@ -123,6 +123,8 @@
   *Dynamic transition, not an all-or-nothing switch: the allocation evolves smoothly rather than staying fixed or flipping overnight. In early accumulation you can tilt toward index funds (e.g., roughly **70%–80% index + 20%–30% income**); if earned income rises and the gap shrinks, the index share can move back up; and as you age or must-spend needs grow, gradually raise the income ETF weight to transition steadily toward a cash-flow portfolio.*
 - **尽量不投个股，优先用 ETF 实现分散（Avoid Individual Stocks; Diversify via ETFs）**：遵循分散投资（diversification）原则，**默认不持有个股（包括个别股息股）**，优先通过分散化 ETF 搭建指数型与收入型仓位。这与转录稿中主讲人 2020 年后为降低个股减息风险、宁愿带亏卖出个股转向分散基金的经验方向一致，但以 Jenny 自己的原则为准——从源头上尽量避免单只股票风险，而不是买完再补救。
   *Avoid individual stocks and diversify via ETFs: following Jenny's diversification principle, **the default rule is to avoid holding individual stocks (including single dividend stocks)** and rely on diversified ETFs for both index and income sleeves. While this aligns with the transcript host's post-2020 shift—selling individual stocks even at a loss to cut single-stock dividend-cut risk—Jenny's own rule goes straight to the root: avoid single-stock exposure by default.*
+- **应急金统一标准：3–6 个月生活费现金（Unified Emergency Fund Standard: 3–6 Months of Living Expenses in Cash）**：与仓库主框架（`README.md`）保持完全一致，**应急金标准统一为 3–6 个月生活费的现金**，不再沿用转录稿中主讲人“不留应急金”或“只留几个月”的口径，确保突发开支时无需被迫卖资产。
+  *Unified emergency fund standard — 3–6 months of living expenses in cash: aligned with the main `README.md` framework, **the emergency fund is standardized at 3–6 months of living expenses in cash**, replacing the transcript host's "no emergency fund" or "just a few months" phrasing so unexpected expenses never force asset sales.*
 
 ## 风险与代价
 
@@ -149,7 +151,7 @@
 - **收益率与总回报**：早期视频把再投资后的增长近似等同于股息率；后期视频强调评估基金要看包含价格变化的总回报，并在 RRSP 中把总回报放在首位。（来源：`Why I don’t care about STOCK PRICES as a Passive Income, Dividend Investor ｜ 6 Reasons.srt`；`#1 Concern： Why Do High Yield Funds seem to Have NAV EROSION？ Declining Stock Prices over time？.srt`；`My Income Portfolio & Investing Strategy...If I was STILL a Canadian Resident.srt`）
 - **地区分散的程度**：投资理念视频认为地区分散与行业分散同样重要，应覆盖加拿大、美国、欧洲等；另一视频认为行业分散更重要，只覆盖加拿大和美国也可以。后期主组合偏重美国科技公司。（来源：`My Investing Philosophy & Strategy explained in 5 Key Points ｜ How I Make Passive Income FOREVER.srt`；`NEVER LOSE MONEY in the Stock Market - The 6 “Golden Rules” of my Income Oriented Investing Strategy.srt`；`My Income Portfolio & Investing Strategy...If I was STILL a Canadian Resident.srt`）
 - **房地产**：一方面用收租房产比喻收息投资，另一方面主张卖出自住房并转为租房。（来源：`12 Lessons Learned as a Dividend Investor in 2020｜ Does the Passive Income investing Strategy work？.srt`；`HOT Real Estate Market! Why it’s a PERFECT Time to Sell your Home and INVEST for Passive Income!.srt`）
-- **现金储备**：较早视频说完全不持有现金，2025 年视频则提到保留几个月的生活开支。（来源：`Recession Coming？ 8 Points to Remember + 5 Things to Do as a Passive Income Investor.srt`；`My $2.1 Million Passive Income Portfolio： How Much do I Reinvest？.srt`）
+- **现金储备（已统一口径）**：转录稿中主讲人前后口径不一（早期称零现金、后期称仅留少量短期开支；来源：`Recession Coming？ 8 Points to Remember + 5 Things to Do as a Passive Income Investor.srt`；`My $2.1 Million Passive Income Portfolio： How Much do I Reinvest？.srt`）；**Jenny 已明确统一标准为 3–6 个月生活费的现金应急金**（*standardized at 3–6 months of living expenses in cash*）。
 
 ### 补充说明（非转录稿内容）
 
