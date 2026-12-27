@@ -125,6 +125,8 @@
   *Avoid individual stocks and diversify via ETFs: following Jenny's diversification principle, **the default rule is to avoid holding individual stocks (including single dividend stocks)** and rely on diversified ETFs for both index and income sleeves. While this aligns with the transcript host's post-2020 shift—selling individual stocks even at a loss to cut single-stock dividend-cut risk—Jenny's own rule goes straight to the root: avoid single-stock exposure by default.*
 - **应急金统一标准：3–6 个月生活费现金（Unified Emergency Fund Standard: 3–6 Months of Living Expenses in Cash）**：与仓库主框架（`README.md`）保持完全一致，**应急金标准统一为 3–6 个月生活费的现金**，不再沿用转录稿中主讲人“不留应急金”或“只留几个月”的口径，确保突发开支时无需被迫卖资产。
   *Unified emergency fund standard — 3–6 months of living expenses in cash: aligned with the main `README.md` framework, **the emergency fund is standardized at 3–6 months of living expenses in cash**, replacing the transcript host's "no emergency fund" or "just a few months" phrasing so unexpected expenses never force asset sales.*
+- **适度内部杠杆上限：最高 33%（Moderate Fund-Level Leverage Cap: Max 33%）**：在守住 3–6 个月现金应急金底线的前提下，**可以接受带适量内部杠杆的收入型产品（如部分备兑看涨 ETF / covered call ETF），但杠杆上限不超过 33%**，以控制极端下跌时的回撤放大风险。
+  *Moderate fund-level leverage cap — max 33%: paired with the unified 3–6 month cash emergency fund, **income-oriented products carrying modest internal leverage (such as certain covered call ETFs) are acceptable, capped at a maximum of 33% leverage** to limit drawdown amplification during sharp market declines.*
 
 ## 风险与代价
 
