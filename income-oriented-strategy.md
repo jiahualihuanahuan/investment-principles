@@ -128,6 +128,55 @@
 - **适度内部杠杆上限：最高 33%（Moderate Fund-Level Leverage Cap: Max 33%）**：在守住 3–6 个月现金应急金底线的前提下，**可以接受带适量内部杠杆的收入型产品（如部分备兑看涨 ETF / covered call ETF），但杠杆上限不超过 33%**，以控制极端下跌时的回撤放大风险。
   *Moderate fund-level leverage cap — max 33%: paired with the unified 3–6 month cash emergency fund, **income-oriented products carrying modest internal leverage (such as certain covered call ETFs) are acceptable, capped at a maximum of 33% leverage** to limit drawdown amplification during sharp market declines.*
 
+## 与股息增长策略的对比
+## Comparison: Income-Oriented ETFs vs. Dividend Growth
+
+在转录稿中，主讲人把**股息增长策略（Dividend Growth Strategy）**定位在“收入型策略”与“纯成长策略”的**正中间（right in the middle）**，并指出两者核心区别在于：被动收入策略把**备兑看涨期权（covered calls）**当作核心现金流引擎、把当期收入放在首位，而股息增长策略更依赖企业盈利与分红的长期递增。（来源：`Recession？! Market Selloff？! ｜ Income vs Growth Investing Compared： Why INCOME WINS During Bad Times.srt`；`What is “Passive Income Investing”？ ｜ My DIY Investing Strategy Explained - Make it your OWN!.srt`）
+*In the transcripts, the host places the **Dividend Growth Strategy** "right in the middle" between income-oriented and pure growth investing: whereas an income-oriented ETF strategy relies heavily on **covered call** premiums to prioritize immediate cash flow, dividend growth relies on companies steadily raising their dividends over time.*
+
+以下结合转录稿观点与 **Jenny 已定原则**，从六个维度做对比（信息整理，不是买卖建议）：
+*Below is a six-dimension comparison combining transcript context with **Jenny's stated principles** (information summary, not buy/sell advice):*
+
+- **现金流特点（当期分配 vs. 股息增长 / Cash Flow: Immediate Distribution vs. Growing Dividends）**：
+  - **收入型 ETF 策略（Income-Oriented / Covered Call）**：当期分配率更高，能立刻产生可观的月度现金流，直接填补每月刚性开支缺口；但分配金额可能随期权权利金、市场波动率与基金净值变化而起伏，缺乏内生股息持续上调的复利感。
+    *Income-oriented / covered call ETFs: higher immediate distributions that can bridge monthly cash-flow gaps right away, though payouts can fluctuate with option premiums, volatility, and NAV rather than rising organically each year.*
+  - **股息增长策略（Dividend Growth）**：初始股息率通常较低，短期内难以仅靠分红覆盖大额月度开支；但底层盈利稳健的企业往往随时间推移逐步提高每股分红，长期看有助于现金流自然对抗通胀。
+    *Dividend growth: lower starting yield—less effective at covering an immediate monthly shortfall—but profitable underlying businesses tend to grow dividends over time, helping income keep pace with inflation.*
+
+- **总回报预期（Total Return Expectations）**：
+  - **收入型 ETF 策略**：卖出看涨期权会在单边牛市中封顶部分涨幅，加上较高的管理费，长期总回报预期通常低于宽基指数和纯成长策略。（来源：`Recession？! Market Selloff？! ｜ Income vs Growth Investing Compared： Why INCOME WINS During Bad Times.srt`；`#1 Concern： Why Do High Yield Funds seem to Have NAV EROSION？ Declining Stock Prices over time？.srt`）
+    *Income-oriented ETFs: capping upside in strong rallies plus higher management fees generally lead to lower long-term total return expectations than broad indexes.*
+  - **股息增长策略**：保留了完整（或接近完整）的股价上涨空间，长期总回报预期通常介于高息备兑看涨 ETF 与宽基成长指数之间，在市场持续上涨时不容易被“封顶”。
+    *Dividend growth: retains full equity upside without an option cap, typically sitting between covered-call income ETFs and broad growth indexes in long-term total return potential.*
+
+- **波动与回撤（Volatility & Drawdowns）**：
+  - **收入型 ETF 策略**：期权权利金在震荡市和温和下跌时能提供一定下行缓冲、降低短期波动（转录稿称之为偏向防御性的股票持有方式；来源：`What is “Passive Income Investing”？ ｜ My DIY Investing Strategy Explained - Make it your OWN!.srt`）；但遇到深熊市时底层资产仍会大幅回撤，若叠加内部杠杆，极端跌幅还会被放大。
+    *Income-oriented ETFs: option premiums soften swings in sideways or mild down markets, but deep bear markets still cause steep drawdowns—and fund-level leverage can amplify sharp declines.*
+  - **股息增长策略**：由于没有期权缓冲，日常波动更接近大盘价值/蓝筹股；但因标的通常偏向现金流稳定、资产负债表较健康的成熟企业，历史上在部分熊市中回撤可能略小于高估值成长股，且不含基金内部杠杆放大风险。
+    *Dividend growth: no option-premium cushion so day-to-day volatility tracks blue-chip equities, though mature, cash-generative businesses without fund-level leverage may avoid leveraged drawdown amplification.*
+
+- **税务影响（加拿大语境 / Tax Implications in Canada）**：
+  - **免税 / 延税账户（TFSA / RRSP）**：两类策略在 TFSA 和 RRSP 内都免受当期资本利得与股息税拖累；核心区别在跨境预扣税——美国上市 ETF 放 RRSP 可免 15% 美国股息预扣税，放 TFSA 则会被扣缴。（来源：`Investment TAXES for Canadians Explained Pt1： ｜ RRSP vs.TFSA ｜ Canadian Dividends vs. U.S. Dividends.srt`）
+    *Inside TFSA / RRSP: both avoid ongoing domestic tax drag; the main nuance is the 15% U.S. withholding tax on U.S.-listed ETF dividends (exempt in RRSP, withheld in TFSA).*
+  - **非注册应税账户（Non-Registered Account）**：加拿大股息增长组合通常以**加拿大合资格股息（Canadian eligible dividends）**为主，享有股息税收抵免，在中低税阶税务友好；而加拿大上市的备兑看涨 ETF 分配往往由资本利得、资本返还（ROC，会调低调整后成本基础 ACB）及部分合资格股息混合构成，转录稿也提到在高收入税阶下资本利得的税务效率往往优于合资格股息。（来源：`My Income Portfolio & Investing Strategy...If I was STILL a Canadian Resident.srt`；实际税务处理以 CRA 现行规定为准。）
+    *In non-registered accounts: Canadian dividend growth primarily pays Canadian eligible dividends (benefiting from the dividend tax credit at lower/middle brackets), whereas Canadian covered-call ETFs typically distribute a mix of capital gains, return of capital (ROC, which lowers ACB), and some eligible dividends; the transcripts note that at higher income brackets capital gains can be more tax-efficient than eligible dividends (always verify against current CRA rules).*
+
+- **适合的人生阶段（Suitable Life Stages）**：
+  - **股息增长策略**：更适合**年轻到中年的积累期**——当下不需要高额当期现金流，希望在保留股价长期增长的同时，用 10–20 年慢慢把分红养大。
+    *Dividend growth: better suited to **early-to-mid accumulation**, when immediate cash flow isn't needed and you have a long horizon to let dividends compound alongside price growth.*
+  - **收入型 ETF 策略**：更适合**当前就存在月度现金流缺口**，或**随着年龄增长、临近/进入退休需要直接靠组合现金流生活**的阶段。
+    *Income-oriented ETFs: better suited when you have an **immediate monthly cash-flow gap** or as you **age toward and into retirement** and want direct portfolio cash flow.*
+
+- **与 Jenny 已定原则的关系（Alignment with Jenny's Stated Principles）**：
+  - **动态配置（Dynamic Allocation）**：Jenny 的核心框架是“宽基指数 + 收入型 ETF”随年龄、主动收入与现金流缺口动态调整。在这个框架里，宽基指数已经承担了长期成长和股息自然增长的功能，收入型 ETF 则精准负责补当下或退休后的月度现金流；股息增长 ETF 可视作两者之间的过渡选项，而非必须额外复杂化的独立主力。
+    *Dynamic allocation: in Jenny's index + income-ETF framework, broad index funds already deliver long-term growth while income ETFs target concrete monthly cash-flow needs; dividend growth sits in between as an optional bridge rather than a mandatory third layer.*
+  - **尽量不投个股（Avoid Individual Stocks）**：传统股息增长投资常通过挑选个股实现，但按 Jenny“默认不持有个股”的分散原则，即便配置股息增长敞口，也应**优先通过分散化 ETF** 实现，避免单只股息股减息风险。
+    *No individual stocks: traditional dividend growth often relies on stock-picking, but under Jenny's diversification rule any dividend-growth exposure should likewise use **diversified ETFs** rather than single stocks.*
+  - **应急金 3–6 个月现金（3–6 Month Cash Emergency Fund）**：无论采用收入型 ETF 还是股息增长 ETF，都必须先守住 **3–6 个月生活费现金**的应急金底线，不拿突发开支去赌分红或被迫卖资产。
+    *3–6 month cash emergency fund: both strategies rest on the same non-negotiable buffer of **3–6 months of living expenses in cash**.*
+  - **内部杠杆上限 33%（Max 33% Fund-Level Leverage）**：股息增长 ETF 通常不带内部杠杆；若选用带内部杠杆的收入型 / 备兑看涨 ETF，则严格遵守 Jenny 设定的**最高 33% 内部杠杆上限**。
+    *Max 33% leverage cap: dividend-growth ETFs are typically unlevered, while any leveraged income / covered-call ETF must stay strictly within Jenny's **33% maximum fund-level leverage cap**.*
+
 ## 风险与代价
 
 ### 转录稿中提到的风险与代价
