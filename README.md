@@ -270,10 +270,24 @@
 
 ---
 
+---
+
+## 专题文档写作建议（Topic File Guideline）
+
+- **尽量以实证数据支撑论点**：除 `README.md` 本身外，本仓库内的专题文档（topic files）**尽量**附带实证数据（如历史数字、回测结果、图表及可复现脚本）来支撑观点，并清晰标注数据来源与“模拟数据/历史数据，非投资建议”。
+- **软性规范，而非硬性门槛**：这是一项“尽量”遵守的写作建议；当某个主题偏重定性框架、行为原则或暂无适用公开数据时，纯文字文档同样完全可接受。
+
+*Topic File Guideline (Soft Norm): Outside of `README.md` itself, topic files in this repository should **preferably** include empirical evidence—historical numbers, backtest results, charts, and reproducible scripts—to support their arguments, with clear data sources and disclaimers. This is a soft "preferably" guideline rather than a hard requirement; pure-text files remain completely acceptable whenever quantitative data is not applicable.*
+
+---
+
 ## 补充阅读（Supplementary Notes）
 
 - [为什么持有黄金：投资框架内的论点](gold-thesis.md)  
   *Why Hold Gold: A Thesis Within the Investment Framework*
+
+- [大宗商品现货与生产商股票配置框架（六大类实证与动态比例回测）](commodities-allocation.md)  
+  *Commodities Allocation Framework: Spot vs. Producer Equities Across 6 Categories*
 
 - [资本资产定价模型（CAPM）](capm.md)  
   *Capital Asset Pricing Model (CAPM)*
