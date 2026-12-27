@@ -4,8 +4,8 @@
 > **重要提示：本文全部数值、表格、回测结果与图表均为「模拟数据/历史数据，非投资建议」（Historical/Simulated Data, Not Investment Advice）。**  
 > 本文件基于公开市场历史价格数据（Yahoo Finance 复权收盘价 `auto_adjust=True` 与 FRED 美国 CPI 数据 `CPIAUCSL`）编写，聚焦六大类大宗商品（贵金属、工业金属、能源/原油、核能/铀、锂电、加密货币）的**现货与生产商/矿企股票比值规律、不同宏观周期下的相对表现、以及动态配置比例的实证检验**。所有数字均由同目录可复现脚本 [`commodities_analysis.py`](commodities_analysis.py) 计算生成，无任何杜撰数据。
 >
-> **覆盖范围说明（Scope Note）**：**原油（能源）与铀（核能）已明确作为核心大宗商品类别保留在本文档中，不单独拆分**；加密货币矿股是否继续留在本文或独立成篇待进一步确认。  
-> *Scope note: **Oil (Energy) and Uranium (Nuclear) are explicitly retained as core categories in this document (not split out)**; whether crypto miners stay here or move to a separate topic remains open.*
+> **覆盖范围说明（Scope Note）**：**原油（能源）、铀（核能）与加密货币矿股全部统一保留在本文档中，不单独拆篇**（六大类均纳入同一“现货 vs. 生产商/矿企”配置框架下对比）。  
+> *Scope note: **Oil (Energy), Uranium (Nuclear), and Crypto miners are all retained in this single document (not split out)** so all 6 categories can be compared under one unified spot-vs-producer framework.*
 
 ---
 
@@ -160,7 +160,6 @@
 ## 七、待进一步确认的框架问题（Open Questions）
 
 1. **动态调仓规则的定型**：鉴于黄金 20 年实证中简单 `200D SMA` 50/50 切换未跑赢 `100% GLD`，黄金是否单独设定更保守的矿股上限（例如 `0%–20%`）或叠加“比值低于历史中位数才加矿股”的估值条件，而将 `200D SMA` 趋势动态规则主要应用于铜、铀、白银等强杠杆品种？
-2. **加密货币矿股与锂的归类（Crypto Miners & Lithium Boundary）**：原油与铀已确认保留在本文档中；加密货币矿股（高股票 Beta）是否继续保留在本大宗商品文档中，还是拆分为独立专题，待最终确认。*Oil and uranium are confirmed to stay in this document; whether crypto miners (high equity beta) remain here or move to a standalone topic is still TBD.*
 
 ---
 
