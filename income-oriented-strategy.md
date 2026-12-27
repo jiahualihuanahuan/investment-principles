@@ -215,21 +215,21 @@
 
 ## 参考转录稿清单
 
-1. `What is “Passive Income Investing”？ ｜ My DIY Investing Strategy Explained - Make it your OWN!.srt`（Drive ID: `1ltvQo8tS9GLKW0TX7feLRk0csCFjvtK_`）
-2. `Why I don’t care about STOCK PRICES as a Passive Income, Dividend Investor ｜ 6 Reasons.srt`（Drive ID: `1sGTtu7FlsYXZRtDFaK5dCVUIncVwU74g`）
-3. `My Plan to LOSE $0 During the 2025 Market Crash as a Passive Income Investor (100% Guaranteed).srt`（Drive ID: `1t06D8OGZzd4ju32R8l8XVYsqvliewXLm`）
-4. `My Investing Philosophy & Strategy explained in 5 Key Points ｜ How I Make Passive Income FOREVER.srt`（Drive ID: `1c_i6gOVn1kktMXsFJ_eAB0rmhlAccQYB`）
-5. `U.S. ETFs for Passive Income ｜ Dividend + Covered Call ETFs for Americans + Great for Canadian RRSPs.srt`（Drive ID: `12yDEIO_WwD0gzgjSXl4dTE_d34eFKFLV`）
-6. `Recession Coming？ 8 Points to Remember + 5 Things to Do as a Passive Income Investor.srt`（Drive ID: `11tSHiacnIJC_zkMOnZ4TnncT_4OeJZRI`）
-7. `12 Lessons Learned as a Dividend Investor in 2020｜ Does the Passive Income investing Strategy work？.srt`（Drive ID: `1Jexlr24F2uYAWGez2HqlsKm8c-iw0mfH`）
-8. `My $2.1 Million Passive Income Portfolio： How Much do I Reinvest？.srt`（Drive ID: `13sqHAGxN5gtdpYwaaYlsf5LUOKIaEq6B`）
-9. `TOP 3 DIVIDEND STOCK PICKS OF THE MONTH ｜ SEPTEMBER 2020 ｜ PASSIVE INCOME INVESTING ｜ REITs ｜ ETFs.srt`（Drive ID: `1MRMhefrwKas3ry5uXMynUoOQ-bW_qhRP`）
-10. `HOT Real Estate Market! Why it’s a PERFECT Time to Sell your Home and INVEST for Passive Income!.srt`（Drive ID: `1O7Sz19NkDHXwHzZAejbARy4I7Ey22QeC`）
-11. `NEVER LOSE MONEY in the Stock Market - The 6 “Golden Rules” of my Income Oriented Investing Strategy.srt`（Drive ID: `15LQCfwgX5mQEJ4XA7wlzu7cWSaXYqU-r`）
-12. `Recession？! Market Selloff？! ｜ Income vs Growth Investing Compared： Why INCOME WINS During Bad Times.srt`（Drive ID: `1Iu354s22RmZU6BPcdTvfEcoiYZ8GBuKF`）
-13. `#1 Concern： Why Do High Yield Funds seem to Have NAV EROSION？ Declining Stock Prices over time？.srt`（Drive ID: `1KAY1YRyrOM5xLtDEUpQnG4d470iqHla5`）
-14. `2 Income Investing MISTAKES to AVOID! Total Return Tracking & Keeping Up.srt`（Drive ID: `1rTF_Se2gBwWUVYPQJMeDKbklFqNsSIVN`）
-15. `Investment TAXES for Canadians Explained Pt1： ｜ RRSP vs.TFSA ｜ Canadian Dividends vs. U.S. Dividends.srt`（Drive ID: `1BhKJj2lnUpbE4pSJYuGst44nE_DIqtGp`）
-16. `My Income Portfolio & Investing Strategy...If I was STILL a Canadian Resident.srt`（Drive ID: `1cr7cA3KtI190bNoqXhDOQy0RfTgppYUV`）
+1. `What is “Passive Income Investing”？ ｜ My DIY Investing Strategy Explained - Make it your OWN!.srt`
+2. `Why I don’t care about STOCK PRICES as a Passive Income, Dividend Investor ｜ 6 Reasons.srt`
+3. `My Plan to LOSE $0 During the 2025 Market Crash as a Passive Income Investor (100% Guaranteed).srt`
+4. `My Investing Philosophy & Strategy explained in 5 Key Points ｜ How I Make Passive Income FOREVER.srt`
+5. `U.S. ETFs for Passive Income ｜ Dividend + Covered Call ETFs for Americans + Great for Canadian RRSPs.srt`
+6. `Recession Coming？ 8 Points to Remember + 5 Things to Do as a Passive Income Investor.srt`
+7. `12 Lessons Learned as a Dividend Investor in 2020｜ Does the Passive Income investing Strategy work？.srt`
+8. `My $2.1 Million Passive Income Portfolio： How Much do I Reinvest？.srt`
+9. `TOP 3 DIVIDEND STOCK PICKS OF THE MONTH ｜ SEPTEMBER 2020 ｜ PASSIVE INCOME INVESTING ｜ REITs ｜ ETFs.srt`
+10. `HOT Real Estate Market! Why it’s a PERFECT Time to Sell your Home and INVEST for Passive Income!.srt`
+11. `NEVER LOSE MONEY in the Stock Market - The 6 “Golden Rules” of my Income Oriented Investing Strategy.srt`
+12. `Recession？! Market Selloff？! ｜ Income vs Growth Investing Compared： Why INCOME WINS During Bad Times.srt`
+13. `#1 Concern： Why Do High Yield Funds seem to Have NAV EROSION？ Declining Stock Prices over time？.srt`
+14. `2 Income Investing MISTAKES to AVOID! Total Return Tracking & Keeping Up.srt`
+15. `Investment TAXES for Canadians Explained Pt1： ｜ RRSP vs.TFSA ｜ Canadian Dividends vs. U.S. Dividends.srt`
+16. `My Income Portfolio & Investing Strategy...If I was STILL a Canadian Resident.srt`
 
 > 信息整理，不是买卖建议。
