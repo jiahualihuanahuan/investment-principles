@@ -226,7 +226,7 @@
   *Bear Market Mindset: We all love discounts when shopping, yet when assets go on sale, we often struggle to accept it and panic. As long as you understand the underlying assets you own and believe they will continue to thrive over the long run, there is no reason to fear—a bear market is not the end, but a window to accumulate quality assets at lower prices. Stay calm and keep investing spare cash steadily via DCA.*
 - **没有触发条件时，等着、别动（The Power of Doing Nothing）**：当所有资产都在跌、但既不需要用钱也没触发规则时，不动往往比任何操作都强。
   *When everything is falling and no rule has been triggered, sit tight and wait—doing nothing beats making an emotional move.*
-- **投资成长的三步（Three stages of investor growth）**：第一步，大跌时不卖出；第二步，大跌时敢买入；第三步，大跌时买入、大涨时慢慢卖出。能稳稳做到第一步，你就已经跑赢了绝大多数被情绪牵着走的操作——每一步都值得给自己一点掌声。
+- **投资成长的三步（Three stages of investor growth）**：第一步，大跌时不卖出；第二步，大跌时敢买入；第三步，大跌时按当初定的rebalance规则卖出短期国债、买入风险资产，大涨时按当初定的rebalance规则卖出风险资产、买入短期国债。能稳稳做到第一步，你就已经跑赢了绝大多数被情绪牵着走的操作——每一步都值得给自己一点掌声。
   *Three stages of investor growth: Stage 1, don't sell in a crash; Stage 2, buy in a crash; Stage 3, buy in a crash and trim gradually into rallies. Simply mastering Stage 1 already puts you ahead of most emotional decisions—give yourself credit at every step.*
 
 ---
