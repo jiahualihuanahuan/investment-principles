@@ -30,6 +30,9 @@
 ## 二、六大类商品：生产商与现货历史比值统计（Historical Producer-to-Spot Ratios）
 
 > **模拟数据/历史数据，非投资建议**。由于不同 ETF 的单份发行价格刻度不同，直接比较原始比值（Raw Ratio = Producer / Spot）仅适用于同一标的纵向观察；下表同时给出**归一化比值（Normalized Ratio，以共同起始日为 100）**，以便跨类别直观比较生产商相对现货的长期趋势。所有价格均采用 Yahoo Finance 复权收盘价（`auto_adjust=True`，含分红与拆股调整）。
+>
+> **标的选用口径（ETF Selection Principle）**：看回测历史需求——需要长历史回测或跨周期比值研究时，选用成立时间更久的代表性 ETF（例如黄金现货 `GLD`）；不需要长历史时（如日常跟踪或实际配置参考），选用费率更低的同类 ETF（例如 `IAU` / `GLDM` 等），两者跟踪同一底层资产，实际差距不大。  
+> *ETF selection depends on history needs: use longer-tenured ETFs (e.g., `GLD`) when long backtest history is required, and lower-fee equivalents (e.g., `IAU`/`GLDM`) when long history is not needed; practical return differences are small.*
 
 | 类别 (Category) | 标的组合 (Producer / Spot) | 统计区间 (Date Window) | 原始比值均值 / 中位数 | 原始比值区间 (Min ~ Max) | 最新原始比值 (较均值偏离) | 归一化比值均值 / 最新 (起始=100) | 关键结构说明 (Notes) |
 | :--- | :--- | :--- | :---: | :---: | :---: | :---: | :--- |
@@ -147,14 +150,14 @@
 - **行情数据**：Yahoo Finance（通过 Python `yfinance` 获取 `auto_adjust=True` 复权收盘价，截至 2026-12-24；`BTC-USD` 截至 2026-12-27）。已自动剔除 WTI 原油期货 `CL=F` 在 2020-04-20 的负价格异常日。
 - **宏观通胀数据**：美联储圣路易斯分行 FRED 数据库 `CPIAUCSL`（US Consumer Price Index for All Urban Consumers，月度同比，滞后 1 个月避免未来函数，截至 2026-11）。
 - **可复现代码**：全部计算与 3 张图表均由仓库根目录 [`commodities_analysis.py`](commodities_analysis.py) 自动生成，关键阈值（`CPI_HIGH_THRESHOLD`、`SMA_WINDOW`、静态/动态目标权重、交易成本 `TX_COST_BPS`）均集中在脚本顶部可配置区。
+- **标的口径说明（Benchmark Choice）**：回测中优先使用历史更长的代表性 ETF（如 `GLD`）以覆盖完整周期；无需长历史时可等价替换为更低费率的同类 ETF（如 `IAU`/`GLDM`），实际差距很小。*Longer-tenured ETFs (e.g., `GLD`) are used for full-cycle backtests; lower-fee equivalents (e.g., `IAU`/`GLDM`) are interchangeable when long history is unnecessary, with minimal practical difference.*
 
 ---
 
 ## 七、待进一步确认的框架问题（Open Questions）
 
-1. **标准化标的清单**：在最终落地的框架中，黄金现货是标准化为 `GLD` 还是低费率的 `IAU`/`GLDM`？矿股端是否只保留大盘矿股 ETF（`GDX`, `SIL`, `COPX`, `XLE`, `URNM`），剔除高波动小型矿股（`GDXJ`）与单一矿企个股（`FCX`, `CCJ`, `ALB`, `SBSW`）？
-2. **动态调仓规则的定型**：鉴于黄金 20 年实证中简单 `200D SMA` 50/50 切换未跑赢 `100% GLD`，黄金是否单独设定更保守的矿股上限（例如 `0%–20%`）或叠加“比值低于历史中位数才加矿股”的估值条件，而将 `200D SMA` 趋势动态规则主要应用于铜、铀、白银等强杠杆品种？
-3. **非实物类别的归类**：原油（结构性偏向 `XLE` 等能源股而非 `USO`）、锂（无现货 ETF）与加密货币矿股（高股票 Beta）是否继续保留在同一大宗商品文档中，还是将加密货币拆分为独立专题？
+1. **动态调仓规则的定型**：鉴于黄金 20 年实证中简单 `200D SMA` 50/50 切换未跑赢 `100% GLD`，黄金是否单独设定更保守的矿股上限（例如 `0%–20%`）或叠加“比值低于历史中位数才加矿股”的估值条件，而将 `200D SMA` 趋势动态规则主要应用于铜、铀、白银等强杠杆品种？
+2. **非实物类别的归类**：原油（结构性偏向 `XLE` 等能源股而非 `USO`）、锂（无现货 ETF）与加密货币矿股（高股票 Beta）是否继续保留在同一大宗商品文档中，还是将加密货币拆分为独立专题？
 
 ---
 
