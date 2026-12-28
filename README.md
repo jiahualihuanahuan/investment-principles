@@ -299,6 +299,14 @@ Black-Litterman 用贝叶斯方法把市场均衡隐含回报与投资者观点�
 
 [annual-review.md](annual-review.md)
 
+### 工薪与自雇个人所得税（2026 安省与十省对比）
+### Personal & Self-Employment Income Tax (2026 Ontario & 10 Provinces)
+
+梳理 2026 年联邦与安省边际税率、基本个人免税额及单身/已婚/有子女的有效税率差异，拆解自雇双份 CPP、可选 EI、季度预缴与可抵扣开支，并附加拿大十省最高边际税率对比及自雇收入波动对 RRSP 额度的滞后效应。
+*Covers 2026 federal and Ontario marginal tax brackets, basic personal amounts, and effective tax differences across household types, breaks down self-employed dual CPP, optional EI, quarterly instalments, and deductible expenses, and adds a 10-province top marginal rate table plus the RRSP prior-year earned-income lag effect.*
+
+[personal-and-self-employment-tax.md](personal-and-self-employment-tax.md)
+
 ---
 
 信息整理，不是买卖建议。
