@@ -1,235 +1,286 @@
-# 投资原则（第 2 版 · 中英双语）
-# Investment Principles (Version 2 · Bilingual)
+# 投资原则
+# Investment Principles
 
-> **版本说明（Version）：第 2 版（v2）** · 仓库：`investment-principles`
-> 本版为分享友好的公开方法论框架：聚焦底层逻辑、风险认识与可执行纪律，仅含少量非债券类代表性示例（非推荐），不含个人持仓比例。
-> *Version 2 (v2) — a shareable methodology framework focused on core principles, risk awareness, and actionable discipline, with a small set of non-bond illustrative examples (not recommendations) and no personal allocation weights.*
->
-> **版本变更记录（Changelog）：**
-> - **v1**：个人投资笔记初版，包含具体持仓、比例及个人操作记录。
-> - **v2**：重构为极简中英双语公开框架；剥离个人持仓比例，新增“为什么要投资”、投资前地基（稳定收入 / 强制储蓄 / 应急金 / 还高息债）、认识风险（含债券久期与利率风险）、合并资产配置与分散投资（含核心-卫星与账户费率意识）、完善买卖与再平衡纪律、补充加元/美元短期国库券现金管理、客观收息策略、5 步上手清单及完整免责声明。
->   *v1: Initial personal notes with specific holdings, weights, and personal logs. v2: Rebuilt as a minimalist bilingual public framework—removed personal weights and added Why Invest, Pre-Investing Foundation, Understanding Risk (including bond duration & interest-rate risk), merged Asset Allocation & Diversification (Core/Satellite, accounts & fees), Buying/Selling & Rebalancing Discipline, CAD vs. USD T-bill Cash Management, balanced Income Strategy, 5-Step Quick Start, and full Disclaimer.*
+Jenny 的投资原则目录：核心章节讲底层逻辑与纪律，专题展开具体主题。
+*Contents of Jenny's investment principles: core sections cover the underlying logic and discipline; topic notes go deeper on specific subjects.*
 
-**全文结构（Overview）**
+## 核心章节（Core Sections）
 
-- **一、为什么要投资（Why Invest）**
-- **二、投资前先打好地基（Before You Invest: Build the Foundation）**
-- **三、底层信念（Core Beliefs）**
-- **四、认识风险（Understanding Risk）**
-- **五、资产配置与分散投资（Asset Allocation & Diversification）**
-- **六、买入纪律（怎么买）（Buying Discipline: How to Buy）**
-- **七、卖出纪律（怎么卖）（Selling Discipline: When to Sell）**
-- **八、现金管理（Cash Management）**
-- **九、收息策略：收息型 ETF（Income Strategy: Yield-Focused ETFs）**
-- **十、熊市心态与不动原则（Bear Market Mindset & The Power of Doing Nothing）**
-- **十一、投资心态（Investor Mindset）**
-- **十二、极简 5 步上手清单（5-Step Quick Start）**
-
----
-
-## 一、为什么要投资
-## Why Invest
+### 一、为什么要投资
+### Why Invest
 
 钱放着不动，购买力会因通胀悄悄缩水；投资把闲置储蓄变成生产性资本，借助复利和时间对抗通胀。
 *Idle cash quietly loses purchasing power to inflation; investing turns savings into productive capital and uses compounding and time to stay ahead.*
 
-→ [sections/why-invest.md](sections/why-invest.md)
+[sections/why-invest.md](sections/why-invest.md)
+
+### 二、投资前先打好地基
+### Before You Invest: Build the Foundation
+
+投资前先稳住收入、强制储蓄、还清高息消费债，并留够 3–6 个月应急备用金，只用短期用不到的闲钱进场。
+*Before investing, keep steady income, save consistently, pay off high-interest consumer debt, and hold a 3–6 month emergency fund, so only money not needed soon goes into the market.*
+
+[sections/before-you-invest.md](sections/before-you-invest.md)
+
+### 三、底层信念
+### Core Beliefs
+
+法币体系下通胀是结构性常态，投资靠在市场中的时间而不是择时；长期投资者不在乎短期买贵买便宜，因为复利会稀释进场价差异。
+*Inflation is structural under fiat money, and investing relies on time in the market rather than timing; long-term investors do not worry about buying slightly high or low, because compounding dilutes entry-price differences.*
+
+[sections/core-beliefs.md](sections/core-beliefs.md)
+
+### 四、认识风险
+### Understanding Risk
+
+所有投资都有风险：梳理股市融资与股权稀释、价格剧烈波动、债券久期与利率风险，以及股票、短期国债、黄金、REIT 和加密货币各自的主要风险。
+*All investing carries risk: equity financing and dilution, sharp price swings, bond duration and interest-rate risk, and the main risks of equities, short-term government bonds, gold, REITs, and crypto.*
+
+[sections/understanding-risk.md](sections/understanding-risk.md)
+
+### 五、资产配置与分散投资
+### Asset Allocation & Diversification
+
+围绕长期增长与稳定现金流，用分散的 ETF 搭建核心-卫星组合，跨资产类别分散，并优先用满免税 / 延税账户、控制费率。
+*Around long-term growth and steady cash flow, build a core-satellite portfolio with diversified ETFs, spread risk across asset classes, and prioritize tax-sheltered accounts and low fees.*
+
+[sections/asset-allocation.md](sections/asset-allocation.md)
+
+### 六、买入纪律（怎么买）
+### Buying Discipline: How to Buy
+
+先定目标配置比例，再选一次性买入或定投；每次新资金优先补当前低配的资产，不凭情绪临场乱买。
+*Set target weights first, then choose lump-sum or DCA; each new contribution goes first to underweight assets, without ad-hoc emotional buying.*
+
+[sections/buying-discipline.md](sections/buying-discipline.md)
+
+### 七、卖出纪律（怎么卖）
+### Selling Discipline: When to Sell
+
+卖出不是猜顶或择时，只在需要现金、持仓偏离目标配置，或投资论点被破坏时触发；论点被破坏时立即卖出，不等回本。
+*Selling is not about timing the market; it happens only when cash is needed, holdings drift from target, or the thesis breaks—and a broken thesis means selling immediately, without waiting to get back to breakeven.*
+
+[sections/selling-discipline.md](sections/selling-discipline.md)
+
+### 八、现金管理
+### Cash Management
+
+这里的现金指超短期政府国库券，按加元与美元用途区分产品；它既是应急缓冲，也是再平衡时的资金来源。
+*Cash here means ultra-short government T-bills, with different products for CAD and USD needs; it is both an emergency buffer and a source of funds for rebalancing.*
+
+[sections/cash-management.md](sections/cash-management.md)
+
+### 九、收息策略：收息型 ETF
+### Income Strategy: Yield-Focused ETFs
+
+通过分散的收息型 ETF，在不卖出份额的情况下获得现金流；要看总回报而不只看分配率，年轻积累期可以不配或少配。
+*Diversified income ETFs can provide cash flow without selling shares; judge them by total return, not distribution rate, and they are optional during early accumulation.*
+
+[sections/income-strategy.md](sections/income-strategy.md)
+
+### 十、熊市心态与不动原则
+### Bear Market Mindset & The Power of Doing Nothing
+
+把下跌看作优质资产打折；没有触发规则时不动；投资成长分三步：大跌不卖、大跌敢买、按再平衡规则在大跌时买入、大涨时减持。
+*Treat declines as discounts on quality assets and do nothing unless a rule triggers; investor growth has three stages: don't sell in a crash, buy in a crash, and follow rebalancing rules to buy in crashes and trim in rallies.*
+
+[sections/bear-market-mindset.md](sections/bear-market-mindset.md)
+
+### 十一、投资心态
+### Investor Mindset
+
+长期结果取决于在市场最吵、情绪最乱时仍执行既定规则；警惕 FOMO、锚定成本价和损失厌恶，临时改主意前先过三问。
+*Long-term results depend on following preset rules when markets are loudest; watch for FOMO, anchoring to purchase price, and loss aversion, and run a three-question check before changing course.*
+
+[sections/investor-mindset.md](sections/investor-mindset.md)
+
+### 十二、极简 5 步上手清单
+### 5-Step Quick Start
+
+五步上手：打好地基、优先用满免税 / 延税账户、写下目标比例与上限、开启低费率宽基 ETF 定投，并按季度检查、10 / 20 个绝对百分点阈值再平衡。
+*Five steps: build the foundation, prioritize tax-sheltered accounts, write down target weights and caps, automate low-cost broad-ETF DCA, and rebalance with a quarterly review and 10 / 20 absolute percentage-point thresholds.*
+
+[sections/quick-start.md](sections/quick-start.md)
+
+## 专题（Topic Notes）
+
+### 为什么必须投资以跟上：大熔融叙事
+### Why We Need to Invest to Keep Up: Great Melt-Up Narrative
+
+从债务约束下政策偏向宽松、通胀可能再加速的“大熔融”叙事出发，说明为什么要持有生产性资产和部分实物资产以跟上通胀，并指出极端结局并非必然。
+*Uses the Great Melt-Up narrative—debt constraints tilting policy toward ease and possible re-accelerating inflation—to explain why productive and some real assets are needed to keep up, while noting extreme outcomes are not inevitable.*
+
+[great-meltup-thesis.md](great-meltup-thesis.md)
+
+### 认识风险：原文细节
+### Understanding Risk: Original Detail
+
+“认识风险”一章的完整原文：股市融资与稀释、价格波动、债券久期与利率风险，以及各大类资产的核心风险。
+*Full text of the Understanding Risk section: equity financing and dilution, volatility, bond duration and interest-rate risk, and key risks by asset class.*
+
+[understanding-risk.md](understanding-risk.md)
+
+### 资产配置与分散投资：原文细节
+### Asset Allocation and Diversification: Original Detail
+
+“资产配置”一章的完整原文：核心-卫星结构，股票、短期国债、黄金、REIT、加密货币等大类资产说明，分散投资原则，以及账户与费率意识。
+*Full text of the Asset Allocation section: core-satellite structure, explanations of equities, short-term government bonds, gold, REITs, and crypto, diversification, and account and fee awareness.*
+
+[asset-allocation.md](asset-allocation.md)
+
+### 现金管理：原文细节
+### Cash Management: Original Detail
+
+“现金管理”一章的完整原文：现金以超短期国库券形式持有，加元产品用于本地开支与应急，美元产品用于美元资产的再平衡资金。
+*Full text of the Cash Management section: cash held as ultra-short T-bills, CAD products for local expenses and emergencies, and USD products for rebalancing USD assets.*
+
+[cash-management.md](cash-management.md)
+
+### 投资组合再平衡
+### Portfolio Rebalancing
+
+再平衡用于维持预设风险水平：流动资产偏离 10 个绝对百分点、私募 / 非流动资产偏离 20 个绝对百分点时恢复目标，默认每季度检查并优先用现金流调整；附加拿大税务成本、与 DCA 的关系、模拟对比和卖出纪律。
+*Rebalancing maintains a preset risk level: restore targets at 10 absolute percentage points of drift for liquid assets and 20 for private / illiquid assets, review quarterly by default, and use cash flows first; includes Canadian tax costs, the link with DCA, a simulated comparison, and selling discipline.*
+
+[rebalancing.md](rebalancing.md)
+
+### 收入型投资策略
+### Income-Oriented Investing Strategy
+
+整理 Passive Income Investing 频道关于收入型投资的理念、备兑看涨机制、税务账户与风险，并写入 Jenny 的立场：收入型与指数型比例取决于年龄、主动收入和现金流缺口，默认用 ETF 而非个股，应急金 3–6 个月，内部杠杆上限 33%。
+*Summarizes the Passive Income Investing channel's income-investing ideas, covered-call mechanics, tax accounts, and risks, and records Jenny's position: the income-versus-index split depends on age, earned income, and cash-flow gap, with ETFs rather than individual stocks, a 3–6 month emergency fund, and internal leverage capped at 33%.*
+
+[income-oriented-strategy.md](income-oriented-strategy.md)
+
+### 为什么持有黄金与贵金属
+### Why Hold Gold and Precious Metals
+
+黄金不产生现金流，持有理由是货币稀缺性、对法币贬值与通胀的对冲，以及与股债较低的相关性；它是小比例卫星仓位，按事先规则买卖，不择时。
+*Gold produces no cash flow; the case rests on monetary scarcity, hedging fiat debasement and inflation, and low correlation with stocks and bonds. It is a small satellite, bought and sold by preset rules without timing.*
+
+[gold-thesis.md](gold-thesis.md)
+
+### 白银论点：工业需求与货币角色
+### Silver Thesis: Industrial Demand and Monetary Role
+
+白银兼具工业与货币属性，工业需求占主导，波动高于黄金、缺乏央行储备需求；在组合中只适合作为贵金属卫星里更小比例的高 beta 补充。
+*Silver is both industrial and monetary, with industrial demand dominant, higher volatility than gold, and little central-bank reserve demand; it fits only as a smaller high-beta complement within a precious-metals satellite.*
+
+[silver-thesis.md](silver-thesis.md)
+
+### 大宗商品现货与生产商股票配置框架
+### Commodities Allocation Framework: Spot vs. Producer Equities
+
+用历史数据比较六大类商品（贵金属、铜、原油、铀、锂、加密货币）的现货与生产商股票：黄金以现货为主（回测用 GLD，低费率可用 IAU / GLDM），原油以能源生产商为主，两者都不用 200 日均线切换；原油、铀和加密货币矿股均保留在同一框架中。
+*Compares spot and producer equities across commodity categories using historical data: gold is held mainly as spot (GLD in backtests, lower-fee IAU / GLDM otherwise) and oil mainly through energy producers, with no 200-day moving-average switching for either; oil, uranium, and crypto miners are all kept in the same framework.*
+
+[commodities-allocation.md](commodities-allocation.md)
+
+### 行为金融学
+### Behavioral Finance
+
+介绍损失厌恶、过度自信、从众、锚定和近因偏差如何导致追涨杀跌和过度交易，并说明预先写好的目标比例、定投、再平衡和熊市不动规则如何约束这些偏差。
+*Explains how loss aversion, overconfidence, herding, anchoring, and recency bias lead to chasing, panic selling, and overtrading, and how preset weights, DCA, rebalancing, and doing nothing in bear markets keep those biases in check.*
+
+[behavioral-finance.md](behavioral-finance.md)
+
+### 尾部风险与极端事件
+### Tail Risk and Extreme Events
+
+金融资产回报呈肥尾分布，单次极端回撤可抹掉多年收益；应对靠分散、仓位上限、避免不必要杠杆、应急金和按规则再平衡，而不是预测危机。
+*Asset returns have fat tails, and one extreme drawdown can erase years of gains; the response is diversification, position caps, avoiding unnecessary leverage, an emergency fund, and rule-based rebalancing rather than predicting crises.*
+
+[tail-risk.md](tail-risk.md)
+
+### 资本资产定价模型（CAPM）
+### Capital Asset Pricing Model (CAPM)
+
+CAPM 认为预期回报只由相对市场的系统性风险（beta）决定；文中说明其公式、假设与局限，并指出它支持宽基核心仓位，分散仍是降低个别风险的核心工具。
+*CAPM says expected return depends only on systematic risk relative to the market (beta); the note covers the formula, assumptions, and limits, and notes that it supports broad core holdings while diversification remains the main tool against idiosyncratic risk.*
+
+[capm.md](capm.md)
+
+### Black-Litterman 模型
+### Black-Litterman Model
+
+Black-Litterman 用贝叶斯方法把市场均衡隐含回报与投资者观点按置信度结合，减少均值-方差优化的极端权重；对多数长期投资者，宽基核心加规则再平衡已经足够。
+*Black-Litterman uses a Bayesian blend of market-equilibrium implied returns and investor views weighted by confidence, reducing extreme mean-variance weights; for most long-term investors, broad core holdings plus rule-based rebalancing are enough.*
+
+[black-litterman.md](black-litterman.md)
+
+### 因子投资（Fama-French 等）
+### Factor Investing (Fama-French and Beyond)
+
+介绍市场、规模、价值、盈利能力、投资和动量等因子及其历史溢价与局限；因子倾斜属于卫星或轻度主动选择，不应因近期表现频繁切换。
+*Introduces market, size, value, profitability, investment, and momentum factors, their historical premia, and their limits; factor tilts are satellite or mildly active choices and should not be switched based on recent performance.*
+
+[factor-investing.md](factor-investing.md)
+
+### 加拿大投资账户与税务结构
+### Canadian Investment Accounts and Tax Structure
+
+整理 TFSA、RRSP、FHSA、RESP、非注册账户和融资账户的税务规则，以及哪类资产放哪个账户；记录 Jenny 的原则：优先 ETF、3–6 个月应急金、收入型产品内部杠杆上限 33%。
+*Covers tax rules for TFSA, RRSP, FHSA, RESP, non-registered, and margin accounts, and which assets fit which account; records Jenny's principles of preferring ETFs, a 3–6 month emergency fund, and internal leverage on income products capped at 33%.*
+
+[canadian-account-tax-structure.md](canadian-account-tax-structure.md)
+
+### 税务意识再平衡：执行逻辑
+### Tax-Aware Rebalancing: Execution Logic
+
+在已定的再平衡规则之上，说明需要卖出时的顺序：先在 TFSA / RRSP 内调整，非注册账户优先税务损耗收割并注意表面亏损规则，优先使用 ROC 现金流；并讲跨账户资产摆放和 TFSA 频繁交易风险。
+*Builds on the settled rebalancing rules and sets the order when selling is needed: adjust inside TFSA / RRSP first, harvest losses in non-registered accounts while watching the superficial loss rule, and use ROC cash flow first; also covers cross-account asset location and the TFSA frequent-trading risk.*
+
+[tax-aware-rebalancing.md](tax-aware-rebalancing.md)
+
+### 退休后账户提取顺序：终身税负平滑
+### Retirement Withdrawal Sequence: Lifetime Tax Smoothing
+
+退休后先从 RRSP / RRIF 提取填满目标低税档，不够再用 TFSA 补差额，RRSP 仍有低税档空间时不动 TFSA；并讨论 OAS 前的空窗期、OAS 回收与 GIS、非注册账户资本利得递延。
+*After retirement, withdraw from RRSP / RRIF first to fill the target low tax bracket, top up from the TFSA only if needed, and leave the TFSA untouched while RRSP low-bracket room remains; also covers the gap years before OAS, OAS clawback and GIS, and deferring capital gains in non-registered accounts.*
+
+[retirement-withdrawal-sequence.md](retirement-withdrawal-sequence.md)
+
+### 遗产规划与受益人指定
+### Estate Planning and Beneficiary Designations
+
+以安大略省为视角，说明 TFSA 继任持有人与受益人的区别、RRSP / RRIF 非配偶受益人的税务风险、FHSA 与 RESP 的承接安排，以及非注册账户视同出售、遗产管理税和与成年子女联名账户的风险。
+*From an Ontario perspective, explains successor holder versus beneficiary for a TFSA, tax risk when RRSP / RRIF beneficiaries are not a spouse, succession for FHSA and RESP, and deemed disposition, estate administration tax, and the risks of joint accounts with adult children.*
+
+[estate-beneficiary.md](estate-beneficiary.md)
+
+### 货币风险：加拿大投资者的汇率敞口
+### Currency Risk: FX Exposure for Canadian Investors
+
+对冲与否无法消除货币风险，只是选择暴露在哪一侧；Jenny 的个人框架是 hedged 与 non-hedged 各占一半（50/50），代替对汇率方向的判断。另讲换汇成本和按加元记录 ACB。
+*Hedging or not does not remove currency risk; it only chooses which side to be exposed to. Jenny's personal framework holds hedged and unhedged half and half (50/50) instead of judging the direction of exchange rates. Also covers conversion costs and recording ACB in CAD.*
+
+[currency-risk.md](currency-risk.md)
+
+### 回报顺序风险
+### Sequence of Returns Risk
+
+退休提款期，同样一组回报若下跌发生在前期，结果会差很多；用 100 万本金的示例演算说明，并指出 covered call 不能消除顺序风险。解法是让分配覆盖必须开支，或保留 2–3 年现金垫；另补通胀与现金实际收益。
+*During retirement withdrawals, the same returns hurt far more when declines come early; a $1,000,000 example shows this, and covered calls do not eliminate sequence risk. Mitigations are distributions that cover essential spending or a 2–3 year cash buffer; a note on inflation and the real return on cash is included.*
+
+[sequence-of-returns-risk.md](sequence-of-returns-risk.md)
+
+### 为什么买这些资产类别，为什么不是别的
+### Why These Asset Classes (and Not Others)
+
+比较股票 / 宽基指数、债券、REIT 和商品的收益来源与短板，分析直接买房出租和工作的隐性时间成本；结论是被动、分散、低维护的资产优先，主动经营类资产要先算清全部时间成本。
+*Compares where returns come from and the weaknesses of equities / broad indexes, bonds, REITs, and commodities, and examines the hidden time costs of direct rental property and of working; the conclusion favours passive, diversified, low-maintenance assets, and active assets only after counting all time costs.*
+
+[why-these-asset-classes.md](why-these-asset-classes.md)
+
+### 主动经营类项目值得做吗
+### Active Ventures vs Passive Investing
+
+比较小生意、加盟店和房产翻新转卖与被动指数投资，把个人时间一起计入；示例中 20 万美元加盟店五年赚 25 万美元但投入 12,500 小时，80 万美元翻新转卖在涨 5% 时仍亏损，售价需涨约 16.5% 才回本。
+*Compares small businesses, franchises, and property flips with passive index investing, counting personal time; in the examples a $200,000 franchise earns $250,000 over five years but takes 12,500 hours, and an $800,000 flip still loses money after a 5% price rise, needing about a 16.5% rise to break even.*
+
+[active-ventures-vs-passive.md](active-ventures-vs-passive.md)
 
 ---
 
-## 二、投资前先打好地基
-## Before You Invest: Build the Foundation
-
-投资前先打好地基：稳定收入与强制储蓄、先还清高息消费债，并留够 3–6 个月应急备用金。
-*Build the foundation first: stable income and forced savings, pay off high-interest debt, and keep a 3–6 month emergency fund.*
-
-→ [sections/before-you-invest.md](sections/before-you-invest.md)
-
----
-
-## 三、底层信念
-## Core Beliefs
-
-在法币体系下，通胀是结构性常态；投资是把储蓄转为生产性资产，并依靠在市场中的时间，而不是择时。
-*Under fiat money, inflation is structural; investing converts savings into productive assets and relies on time in the market rather than timing.*
-
-→ [sections/core-beliefs.md](sections/core-beliefs.md)
-
----
-
-## 四、认识风险
-## Understanding Risk
-
-所有投资都有风险。本节梳理股市融资与稀释、价格波动、债券久期与利率风险，以及各大类资产的主要风险。
-*All investing carries risk. This section covers equity financing and dilution, volatility, bond duration and interest-rate risk, and key risks by asset class.*
-
-→ [sections/understanding-risk.md](sections/understanding-risk.md)
-
----
-
-## 五、资产配置与分散投资
-## Asset Allocation & Diversification
-
-围绕长期增长与稳定现金流，用分散的 ETF 搭建核心-卫星组合，跨资产类别分散，并注意账户与费率。
-*Around long-term growth and steady cash flow, build a core-satellite portfolio with diversified ETFs, diversify across asset classes, and mind accounts and fees.*
-
-→ [sections/asset-allocation.md](sections/asset-allocation.md)
-
----
-
-## 六、买入纪律（怎么买）
-## Buying Discipline: How to Buy
-
-先定目标配置比例，再选一次性买入或定投，并用新资金优先补低配资产。
-*Set target weights first, choose lump-sum or DCA, and use new cash to top up underweight assets.*
-
-→ [sections/buying-discipline.md](sections/buying-discipline.md)
-
----
-
-## 七、卖出纪律（怎么卖）
-## Selling Discipline: When to Sell
-
-卖出不是为了猜顶或择时，只有需要现金、或持仓偏离目标配置时才触发。
-*Selling is not about timing the market; it is triggered only when cash is needed or holdings drift from the target allocation.*
-
-→ [sections/selling-discipline.md](sections/selling-discipline.md)
-
----
-
-## 八、现金管理
-## Cash Management
-
-这里的现金指超短期政府国库券，按加元与美元用途区分；它既是应急缓冲，也是再平衡弹药库。
-*Cash here means ultra-short government T-bills, split by CAD and USD use; it is both an emergency buffer and rebalancing dry powder.*
-
-→ [sections/cash-management.md](sections/cash-management.md)
-
----
-
-## 九、收息策略：收息型 ETF
-## Income Strategy: Yield-Focused ETFs
-
-通过分散的收息型 ETF，在不卖出份额的情况下获得现金流；同时要看总回报，且并非所有阶段都必配。
-*Diversified income ETFs can provide cash flow without selling shares; judge by total return, and note they are optional in some stages.*
-
-→ [sections/income-strategy.md](sections/income-strategy.md)
-
----
-
-## 十、熊市心态与不动原则
-## Bear Market Mindset & The Power of Doing Nothing
-
-把下跌看作优质资产打折；没有触发规则时不动，并按三步成长逐步做到按规则再平衡。
-*Treat declines as discounts on quality assets; do nothing unless a rule triggers, and grow through three stages toward rule-based rebalancing.*
-
-→ [sections/bear-market-mindset.md](sections/bear-market-mindset.md)
-
----
-
-## 十一、投资心态
-## Investor Mindset
-
-长期结果取决于在情绪最乱时仍执行既定规则，并用三问拦住冲动操作。
-*Long-term results depend on following preset rules when emotions are loudest, using a three-question check before impulsive moves.*
-
-→ [sections/investor-mindset.md](sections/investor-mindset.md)
-
----
-
-## 十二、极简 5 步上手清单
-## 5-Step Quick Start
-
-五步上手：打好地基、选对账户、写下比例与上限、开启低费率定投，并低频再平衡。
-*Five steps: build the foundation, choose accounts, write weights and caps, automate low-fee DCA, and rebalance infrequently.*
-
-→ [sections/quick-start.md](sections/quick-start.md)
-
----
-
-**免责声明（Disclaimer）：**
-本文仅为个人学习与投资方法论整理，**信息整理，不是买卖建议**，亦不构成任何财务、税务或法律意见。文中提及的 ETF 代码仅作资产类别示例，并非买入推荐，也不代表适合每个人的风险承受能力或税务居民身份。过往表现不代表未来收益，所有投资均有本金亏损风险；做任何决定前请结合自身收入、负债、现金流与投资周期独立判断，必要时咨询持牌专业顾问。
-*This document is a personal learning summary and methodology framework—information summary, not buy/sell advice, and not financial, tax, or legal advice. Any ETF tickers mentioned are illustrative examples only, not recommendations, and may not suit every reader's risk tolerance or tax residency. Past performance does not guarantee future results, and all investing carries risk of principal loss. Always evaluate your own income, debt, cash flow, and time horizon independently, and consult a licensed professional when needed.*
-
-
-
----
-
----
-
-## 专题文档写作建议（Topic File Guideline）
-
-- **尽量以实证数据支撑论点**：除 `README.md` 本身外，本仓库内的专题文档（topic files）**尽量**附带实证数据（如历史数字、回测结果、图表及可复现脚本）来支撑观点，并清晰标注数据来源与“模拟数据/历史数据，非投资建议”。
-- **软性规范，而非硬性门槛**：这是一项“尽量”遵守的写作建议；当某个主题偏重定性框架、行为原则或暂无适用公开数据时，纯文字文档同样完全可接受。
-
-*Topic File Guideline (Soft Norm): Outside of `README.md` itself, topic files in this repository should **preferably** include empirical evidence—historical numbers, backtest results, charts, and reproducible scripts—to support their arguments, with clear data sources and disclaimers. This is a soft "preferably" guideline rather than a hard requirement; pure-text files remain completely acceptable whenever quantitative data is not applicable.*
-
----
-
-## 补充阅读（Supplementary Notes）
-
-- [为什么持有黄金：投资框架内的论点](gold-thesis.md)  
-  *Why Hold Gold: A Thesis Within the Investment Framework*
-
-- [大宗商品现货与生产商股票配置框架（六大类实证与动态比例回测）](commodities-allocation.md)  
-  *Commodities Allocation Framework: Spot vs. Producer Equities Across 6 Categories*
-
-- [资本资产定价模型（CAPM）](capm.md)  
-  *Capital Asset Pricing Model (CAPM)*
-
-- [Black-Litterman 模型](black-litterman.md)  
-  *Black-Litterman Model*
-
-- [行为金融学](behavioral-finance.md)  
-  *Behavioral Finance*
-
-- [因子投资（Fama-French 等）](factor-investing.md)  
-  *Factor Investing (Fama-French and Beyond)*
-
-- [尾部风险与极端事件](tail-risk.md)  
-  *Tail Risk and Extreme Events*
-
-- [为什么必须投资以跟上：大熔融叙事](great-meltup-thesis.md)  
-  *Why We Need to Invest to Keep Up: Great Melt-Up Narrative*
-
-- [白银论点：工业需求与货币角色](silver-thesis.md)  
-  *Silver Thesis: Industrial Demand and Monetary Role*
-
-- [投资组合再平衡](rebalancing.md)  
-  *Portfolio Rebalancing*
-
-- [收入型投资策略](income-oriented-strategy.md)  
-  *Income-Oriented Investing Strategy*
-
-- [认识风险：原文细节](understanding-risk.md)  
-  *Understanding Risk: Original Detail*
-
-- [资产配置与分散投资：原文细节](asset-allocation.md)  
-  *Asset Allocation and Diversification: Original Detail*
-
-- [现金管理：原文细节](cash-management.md)  
-  *Cash Management: Original Detail*
-
-- [加拿大投资账户与税务结构](canadian-account-tax-structure.md)  
-  *Canadian Investment Accounts and Tax Structure*
-
-- [税务意识再平衡：执行逻辑](tax-aware-rebalancing.md)  
-  *Tax-Aware Rebalancing: Execution Logic*
-
-- [退休后账户提取顺序：终身税负平滑](retirement-withdrawal-sequence.md)  
-  *Retirement Withdrawal Sequence: Lifetime Tax Smoothing*
-
-- [遗产规划与受益人指定](estate-beneficiary.md)  
-  *Estate Planning and Beneficiary Designations*
-
-- [货币风险：加拿大投资者的汇率敞口](currency-risk.md)  
-  *Currency Risk: FX Exposure for Canadian Investors*
-
-- [回报顺序风险：退休提款期的顺序本身就是风险](sequence-of-returns-risk.md)  
-  *Sequence of Returns Risk: In Retirement, the Order Itself Is a Risk*
-
-- [为什么买这些资产类别，为什么不是别的](why-these-asset-classes.md)  
-  *Why These Asset Classes (and Not Others)*
-
-- [主动经营类项目值得做吗](active-ventures-vs-passive.md)  
-  *Active Ventures vs Passive Investing*
+信息整理，不是买卖建议。
+*Information summary, not buy/sell advice.*

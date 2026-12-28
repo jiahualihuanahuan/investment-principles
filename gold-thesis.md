@@ -100,12 +100,12 @@
 - **核心**：宽基低费率股票 + 超短期政府债券（生产性资本 + 流动性安全垫）。
 - **卫星**：小比例黄金/贵金属，用于低相关性与尾部特征。仓位大小由事先写好的目标比例与上限决定，而非价格预测。
 - **买入**：按规则（定投或再平衡），不择时。
-- **卖出**：仅因再平衡或现金需求，而非情绪或短期价格。
+- **卖出**：仅因再平衡、现金需求，或投资论点被破坏；论点被破坏时立即卖出，不等回本。不因情绪或短期价格卖出。
 - **工具**：优先低费率、实物支持的流动工具（示例仅作类别说明，非推荐），并考虑账户税务环境。
 
 与行为偏差的关系：预先写好的比例与再平衡规则，正是为了避免在极端上涨后追高、或在回撤中恐慌抛售。
 
-*Core remains broad low-cost equities plus ultra-short government bonds. Gold/precious metals sit as a modest satellite sized by pre-written targets and caps, not by price forecasts. Buy by rule (DCA or rebalancing); sell only for rebalancing or cash needs. Prefer liquid, low-cost vehicles (illustrative only). Pre-committed weights and rebalancing rules are the practical counter to the behavioral tendency to chase extremes or panic on drawdowns.*
+*Core remains broad low-cost equities plus ultra-short government bonds. Gold/precious metals sit as a modest satellite sized by pre-written targets and caps, not by price forecasts. Buy by rule (DCA or rebalancing); sell only for rebalancing, cash needs, or a broken thesis—and sell immediately when the thesis breaks, without waiting to get back to breakeven. Do not sell on emotion or short-term prices. Prefer liquid, low-cost vehicles (illustrative only). Pre-committed weights and rebalancing rules are the practical counter to the behavioral tendency to chase extremes or panic on drawdowns.*
 
 ---
 

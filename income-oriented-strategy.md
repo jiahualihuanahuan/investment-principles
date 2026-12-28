@@ -36,7 +36,7 @@
 - **纯股息基金用于补充分散**：不使用备兑看涨的股息 ETF 可以覆盖全球高股息股票、新兴市场、房地产、管道和基础设施等。（来源：`U.S. ETFs for Passive Income ｜ Dividend + Covered Call ETFs for Americans + Great for Canadian RRSPs.srt`）
 - **从个股转向基金**：2020 年初，个股占其组合 44%，后来降至 19%，并计划进一步降到 10%–15%；持仓数量从约 120 个减少到约 55 个。原因是个股（尤其是小公司）减息或停息的风险最大，而且许多个股与已持有的 ETF 重叠。（来源：`12 Lessons Learned as a Dividend Investor in 2020｜ Does the Passive Income investing Strategy work？.srt`；`My Investing Philosophy & Strategy explained in 5 Key Points ｜ How I Make Passive Income FOREVER.srt`）
 - **后期明确不买个股**：个股存在单点风险（single point of failure）；他自查时也承认自己持有的加密货币 ETF 和单一公司基金并未完全遵守这一规则。（来源：`NEVER LOSE MONEY in the Stock Market - The 6 “Golden Rules” of my Income Oriented Investing Strategy.srt`）
-- **买入时仍看价格**：如果分配金额不变，价格下跌意味着新买入的收益率更高。早期他会寻找尚未恢复的行业，例如 2020 年 9 月选择能源 ETF、金融封闭式基金和以超市为主要租户的 REIT。（来源：`My Investing Philosophy & Strategy explained in 5 Key Points ｜ How I Make Passive Income FOREVER.srt`；`TOP 3 DIVIDEND STOCK PICKS OF THE MONTH ｜ SEPTEMBER 2020 ｜ PASSIVE INCOME INVESTING ｜ REITs ｜ ETFs.srt`）
+- **买入不以价格高低为条件**：转录稿中主讲人提到，如果分配金额不变，价格下跌意味着新买入的收益率更高，早期他会寻找尚未恢复的行业。按 Jenny 的原则，这不作为买入依据：**长期投资者不在乎短期买贵买便宜**，复利会稀释进场价差异；买入按目标配置和定投 / 再平衡规则执行，不挑价格、不挑行业低点，也不为等更低价格而推迟进场（见 [底层信念](sections/core-beliefs.md)）。（来源：`My Investing Philosophy & Strategy explained in 5 Key Points ｜ How I Make Passive Income FOREVER.srt`；`TOP 3 DIVIDEND STOCK PICKS OF THE MONTH ｜ SEPTEMBER 2020 ｜ PASSIVE INCOME INVESTING ｜ REITs ｜ ETFs.srt`）
 - **杠杆区分个人与基金层面**：他不建议个人借钱或使用保证金（margin），因为下跌时可能被追加保证金并被迫卖出；但他接受基金经理在基金内部使用适度杠杆来提高分配。（来源：`What is “Passive Income Investing”？ ｜ My DIY Investing Strategy Explained - Make it your OWN!.srt`；`NEVER LOSE MONEY in the Stock Market - The 6 “Golden Rules” of my Income Oriented Investing Strategy.srt`）
 - **偏好股票，不喜欢债券**：他认为债券收入低，而且利息收入的税务效率较差，因此可以持有行业分散的全股票组合。（来源：`My Investing Philosophy & Strategy explained in 5 Key Points ｜ How I Make Passive Income FOREVER.srt`；`NEVER LOSE MONEY in the Stock Market - The 6 “Golden Rules” of my Income Oriented Investing Strategy.srt`）
 
@@ -193,17 +193,6 @@
 - **税务和预扣税**：账户类型、上市地点和税务居民身份都会影响实际到手收入。（来源：`Investment TAXES for Canadians Explained Pt1： ｜ RRSP vs.TFSA ｜ Canadian Dividends vs. U.S. Dividends.srt`；`My $2.1 Million Passive Income Portfolio： How Much do I Reinvest？.srt`）
 - **潜在利益关系**：部分视频包含付费产品、券商推荐链接、联盟链接或基金公司赞助。（来源：`What is “Passive Income Investing”？ ｜ My DIY Investing Strategy Explained - Make it your OWN!.srt`；`U.S. ETFs for Passive Income ｜ Dividend + Covered Call ETFs for Americans + Great for Canadian RRSPs.srt`；`My Income Portfolio & Investing Strategy...If I was STILL a Canadian Resident.srt`）
 
-### 转录稿之间的差异与待确认之处
-
-- **个股与 ETF**：2020 年的月度推荐仍包括单一 REIT，2020 年总结也表示不会完全放弃个别 REIT；后期则主张不持有个股。（来源：`TOP 3 DIVIDEND STOCK PICKS OF THE MONTH ｜ SEPTEMBER 2020 ｜ PASSIVE INCOME INVESTING ｜ REITs ｜ ETFs.srt`；`12 Lessons Learned as a Dividend Investor in 2020｜ Does the Passive Income investing Strategy work？.srt`；`NEVER LOSE MONEY in the Stock Market - The 6 “Golden Rules” of my Income Oriented Investing Strategy.srt`）
-- **“永不卖出”与实际调整**：2025 年崩盘视频反复强调不要卖出任何东西，其他视频则允许为精简组合而卖出，甚至在亏损时卖出。（来源：`My Plan to LOSE $0 During the 2025 Market Crash as a Passive Income Investor (100% Guaranteed).srt`；`What is “Passive Income Investing”？ ｜ My DIY Investing Strategy Explained - Make it your OWN!.srt`；`12 Lessons Learned as a Dividend Investor in 2020｜ Does the Passive Income investing Strategy work？.srt`）
-- **收入是否稳定**：有的视频说收入不受股价影响或几乎不变；另一些视频承认分配会减少、暂停或随净值变化。（来源：`Why I don’t care about STOCK PRICES as a Passive Income, Dividend Investor ｜ 6 Reasons.srt`；`My Plan to LOSE $0 During the 2025 Market Crash as a Passive Income Investor (100% Guaranteed).srt`；`Recession Coming？ 8 Points to Remember + 5 Things to Do as a Passive Income Investor.srt`；`TOP 3 DIVIDEND STOCK PICKS OF THE MONTH ｜ SEPTEMBER 2020 ｜ PASSIVE INCOME INVESTING ｜ REITs ｜ ETFs.srt`）
-- **备兑看涨的风险描述**：2020 年 9 月的视频称备兑看涨是“零风险”提高分红的方式；其他视频承认它会牺牲上涨空间，而且组合本身仍会大幅下跌。（来源：`TOP 3 DIVIDEND STOCK PICKS OF THE MONTH ｜ SEPTEMBER 2020 ｜ PASSIVE INCOME INVESTING ｜ REITs ｜ ETFs.srt`；`U.S. ETFs for Passive Income ｜ Dividend + Covered Call ETFs for Americans + Great for Canadian RRSPs.srt`；`My Plan to LOSE $0 During the 2025 Market Crash as a Passive Income Investor (100% Guaranteed).srt`）
-- **收益率与总回报**：早期视频把再投资后的增长近似等同于股息率；后期视频强调评估基金要看包含价格变化的总回报，并在 RRSP 中把总回报放在首位。（来源：`Why I don’t care about STOCK PRICES as a Passive Income, Dividend Investor ｜ 6 Reasons.srt`；`#1 Concern： Why Do High Yield Funds seem to Have NAV EROSION？ Declining Stock Prices over time？.srt`；`My Income Portfolio & Investing Strategy...If I was STILL a Canadian Resident.srt`）
-- **地区分散的程度**：投资理念视频认为地区分散与行业分散同样重要，应覆盖加拿大、美国、欧洲等；另一视频认为行业分散更重要，只覆盖加拿大和美国也可以。后期主组合偏重美国科技公司。（来源：`My Investing Philosophy & Strategy explained in 5 Key Points ｜ How I Make Passive Income FOREVER.srt`；`NEVER LOSE MONEY in the Stock Market - The 6 “Golden Rules” of my Income Oriented Investing Strategy.srt`；`My Income Portfolio & Investing Strategy...If I was STILL a Canadian Resident.srt`）
-- **房地产**：一方面用收租房产比喻收息投资，另一方面主张卖出自住房并转为租房。（来源：`12 Lessons Learned as a Dividend Investor in 2020｜ Does the Passive Income investing Strategy work？.srt`；`HOT Real Estate Market! Why it’s a PERFECT Time to Sell your Home and INVEST for Passive Income!.srt`）
-- **现金储备（已统一口径）**：转录稿中主讲人前后口径不一（早期称零现金、后期称仅留少量短期开支；来源：`Recession Coming？ 8 Points to Remember + 5 Things to Do as a Passive Income Investor.srt`；`My $2.1 Million Passive Income Portfolio： How Much do I Reinvest？.srt`）；**Jenny 已明确统一标准为 3–6 个月生活费的现金应急金**（*standardized at 3–6 months of living expenses in cash*）。
-
 ### 补充说明（非转录稿内容）
 
 - 未实现亏损仍会降低当前资产价值和购买力；个别基金或公司可能长期不恢复。
@@ -239,14 +228,14 @@
 ## 附录：README 拆分前原文
 ## Appendix: Original README Text Before the Split
 
-> 以下为拆分前 `README.md` 中该章节的原文，逐字保留，未改写。
-> *Verbatim text of this section from `README.md` before the split; preserved unchanged.*
+> 以下为拆分前 `README.md` 中该章节的原文；与已确定规则不一致之处已在 2026-12-28 总审中改正。
+> *Text of this section from `README.md` before the split; passages inconsistent with settled rules were corrected in the 2026-12-28 review.*
 
 ## 九、收息策略：收息型 ETF
 ## Income Strategy: Yield-Focused ETFs
 
-解决“不卖出也能获得现金流”的问题：通过持有分散的收息型 ETF（如分红 ETF 或备兑看涨 / covered call 策略 ETF——即在持有股票的同时卖出看涨期权换取权利金收入），定期获得分配，支撑日常开支、再投资与逢低加仓。
-*This solves getting cash flow without selling: diversified income ETFs (such as dividend ETFs or covered-call ETFs—which hold stocks while selling call options for option-premium income) pay regular distributions to fund living expenses, reinvestment, and dip buying.*
+解决“不卖出也能获得现金流”的问题：通过持有分散的收息型 ETF（如分红 ETF 或备兑看涨 / covered call 策略 ETF——即在持有股票的同时卖出看涨期权换取权利金收入），定期获得分配，支撑日常开支与再投资。
+*This solves getting cash flow without selling: diversified income ETFs (such as dividend ETFs or covered-call ETFs—which hold stocks while selling call options for option-premium income) pay regular distributions to fund living expenses and reinvestment.*
 
 **客观视角（Balanced Perspective）：**
 - **部分分红 / 收息型 ETF 的长期总收益（含分红再投资）可以接近宽基指数**，在需要现金流或希望平滑心理波动时，值得纳入组合考虑。
@@ -259,8 +248,8 @@
   *Ongoing cash flow: regular distributions cover expenses or reinvestment directly without selling shares.*
 - **适配免税 / 延税账户（Best in tax-sheltered accounts）**：高分红资产最适合放在免税或延税账户（如加拿大的 TFSA、RRSP，或其他地区的同类账户）中持有，避免高频派息带来税务拖累。
   *Best in tax-sheltered accounts: high-distribution assets work best inside tax-sheltered accounts (such as TFSA or RRSP in Canada, or local equivalents) to avoid tax drag on frequent payouts.*
-- **化解“卖出时机 / 收益率顺序风险”（Solves exit-timing & sequence-of-returns risk）**：投资中最容易毁掉复利的，是在市场低谷被迫卖资产换钱；持续现金流让你不必在最差时点变现，守住多年积累的成果。
-  *Solves exit-timing & sequence-of-returns risk: being forced to liquidate at a market bottom can undo years of gains; steady payouts keep you from selling at the worst time.*
+- **平滑现金流，但不能消除回报顺序风险（Smooths cash flow but does not eliminate sequence-of-returns risk）**：投资中最容易毁掉复利的，是在市场低谷被迫卖资产换钱。持续分配可以平滑现金流；但分配本身来自基金总资产，如果生活费超过分配，缺口仍要在低点卖出份额，所以 covered call / 收入型策略**不能消除**回报顺序风险。详见 [sequence-of-returns-risk.md](sequence-of-returns-risk.md)。
+  *Smooths cash flow but does not eliminate sequence-of-returns risk: being forced to liquidate at a market bottom can undo years of gains. Regular distributions can smooth cash flow, but distributions come out of the fund's total assets, and if living expenses exceed them the shortfall still requires selling units at low prices. Covered-call / income strategies therefore do **not** eliminate sequence-of-returns risk. See [sequence-of-returns-risk.md](sequence-of-returns-risk.md).*
 - **缓解波动恐惧（Eases fear of volatility）**：知道下个月依然有现金流进账，面对回撤和震荡时心态更稳，不容易因恐慌而在下跌中被洗出去。
   *Eases fear of volatility: knowing another distribution arrives next month calms your nerves through drawdowns and helps you stay invested through downturns.*
 

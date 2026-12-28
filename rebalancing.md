@@ -12,7 +12,7 @@
 以下来自 Google Drive 的 **Shepherd Capital Markets** 文件夹（未找到完全同名的 “Shepherd Capital” 文件夹），以及该文件夹以外的个人投资笔记。
 
 **Shepherd Capital Markets**
-- **《“散户赚大钱”复盘  调仓思路与再平衡  Excel更新  观众问题.srt》**：仓位上涨后权重过大，会改变整个组合的风险；减仓是为了恢复风险水平，不代表看空该资产。该例中，UNH 从目标 13% 升至 31%，计划减仓；Apple 仅从 15% 升至 16%，不调整；Tesla 虽超配，但因战术性判断暂时保留。高波动资产下跌后，可按原定权重补回。
+- **《“散户赚大钱”复盘  调仓思路与再平衡  Excel更新  观众问题.srt》**：仓位上涨后权重过大，会改变整个组合的风险；减仓是为了恢复风险水平，不代表看空该资产。该例中，UNH 从目标 13% 升至 31%，计划减仓；Apple 仅从 15% 升至 16%，不调整。高波动资产下跌后，可按原定权重补回。
 - **《美股大盘没怎么跌，个股先下了地狱：美股被套怎么办？.srt》**：买入前就定好目标权重，按规则而非浮盈浮亏或恐惧做决定。上涨超配则卖出，下跌低配则买入；补仓的前提是最初买入的理由和基本面没有改变。
 - **《核心卫星组合：一个能帮你“活下去”的核心投资概念.srt》**：介绍了核心卫星组合的带宽再平衡（band rebalancing）。该视频的示例中，再平衡组合收益低于集中持有的组合，但波动率和最大回撤明显更低。两个组合的初始配置也不同，因此差异不完全来自再平衡。
 - **《如何给仓位分配权重与计算风险指标： Covariance Matrix Part 1.srt》**：再平衡是为了保持模型组合的权重、波动率和方差（variance），同时考虑资产之间的相关性。
@@ -197,19 +197,21 @@
 ## 附录：README 拆分前原文
 ## Appendix: Original README Text Before the Split
 
-> 以下为拆分前 `README.md` 中该章节的原文，逐字保留，未改写。
-> *Verbatim text of this section from `README.md` before the split; preserved unchanged.*
+> 以下为拆分前 `README.md` 中该章节的原文；与已确定规则不一致之处已在 2026-12-28 总审中改正。
+> *Text of this section from `README.md` before the split; passages inconsistent with settled rules were corrected in the 2026-12-28 review.*
 
 ## 七、卖出纪律（怎么卖）
 ## Selling Discipline: When to Sell
 
-卖出不是为了猜顶或择时，只有两个明确触发条件：**需要现金时**，以及**持仓偏离资产配置目标比例时**。
-*Selling is never about calling a top or timing the market; it has two clear triggers: **when you need cash** and **when holdings drift off your target asset allocation**.*
+卖出不是为了猜顶或择时，只有三个明确触发条件：**需要现金时**、**持仓偏离资产配置目标比例时**，以及**投资论点被破坏时**。
+*Selling is never about calling a top or timing the market; it has three clear triggers: **when you need cash**, **when holdings drift off your target asset allocation**, and **when the investment thesis breaks**.*
 
-- **偏离再平衡（Threshold rebalancing）**：一般当某类资产偏离目标比例达到 **10–20%** 时触发再平衡，减持超配部分、拉回目标权重。
-  *Threshold rebalancing: generally, once an asset class drifts **10–20%** from its target weight, trim the overweight portion back toward target.*
-- **定期再平衡（Calendar rebalancing，备选参考）**：也可按固定日历节奏（每季度、半年或每年一次）检查并再平衡，省去日常盯盘、减少主观干扰。
-  *Calendar rebalancing (alternative reference): rebalance on a fixed schedule—quarterly, semi-annually, or annually—to avoid constant monitoring and keep emotions out.*
+- **偏离再平衡（Threshold rebalancing）**：按第 1 节的统一阈值规则，某类资产相对目标权重偏离达到 **10 个绝对百分点**（每日可交易的流动资产）或 **20 个绝对百分点**（私募 / 非流动资产）时触发再平衡，拉回目标权重；优先用新资金和分配补低配资产，现金流不足时才卖出超配部分。
+  *Threshold rebalancing: under the unified rule in Section 1, rebalance when an asset class drifts **10 absolute percentage points** (liquid, daily-tradable assets) or **20 absolute percentage points** (private / illiquid assets) from its target weight. Top up underweight assets with new cash and distributions first, and trim overweight holdings only when cash flow is not enough.*
+- **定期检查（Quarterly review，默认）**：默认**每季度检查一次**，达到上述阈值时才再平衡，未达阈值时不交易，省去日常盯盘、减少主观干扰。
+  *Quarterly review (default): check **once a quarter** and rebalance only when the thresholds above are reached; no trade is needed otherwise. This avoids constant monitoring and keeps emotions out.*
+- **论点被破坏时（When the thesis breaks）**：如果某项资产的投资论点被破坏，立即卖出，不等它回到买入成本。
+  *When the thesis breaks: if an asset's investment thesis breaks, sell immediately rather than waiting for it to return to the purchase price.*
 - **需要现金时的顺序（Order when raising cash）**：先从**短期政府债券（short-term government bonds）**取钱应急，避免在市场低点被迫急卖风险资产；之后再慢慢通过**反向 DCA（reverse DCA）**，按再平衡原则分批卖出超配（overweight / off-target）过多的资产，既补回安全垫，又顺势恢复目标配置。
   *Order when raising cash: draw from **short-term government bonds** first so you never have to fire-sell risk assets in a downturn; then gradually trim the most overweight / off-target holdings via **reverse DCA** to replenish your buffer and restore target weights.*
 
