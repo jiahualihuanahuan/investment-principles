@@ -6,6 +6,9 @@
 
 ---
 
+> **活文档（Living document，2026-12-28 起）**：本清单持续维护。每补完一项缺失（例如新建 `longevity-risk.md` 或扩充 `behavioral-finance.md`），就在下方对应条目标题上用删除线划掉，并注明补在哪个文件、哪个 commit，格式：`~~标题~~ — 已补：[文件](文件.md)，commit \`abc1234\``。当前 10 项优先缺失全部保留，等后续章节陆续补齐。
+> *Living document (since 2026-12-28): this list is maintained over time. Each time a gap is filled (for example a new `longevity-risk.md` or an expanded `behavioral-finance.md`), strike through the matching item heading below and note the file and commit that filled it, in the form `~~Title~~ — Filled: [file](file.md), commit \`abc1234\``. All 10 current priority gaps stay on the list until later notes fill them.*
+
 ## 一、现有覆盖清单
 ## Coverage Inventory
 

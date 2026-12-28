@@ -331,6 +331,14 @@ Black-Litterman 用贝叶斯方法把市场均衡隐含回报与投资者观点�
 
 [investment-policy-statement.md](investment-policy-statement.md)
 
+### CFA 课程差距分析（活文档）
+### CFA Curriculum Gap Analysis (Living Document)
+
+对照 CFA 一、二级的投资组合管理、量化方法、个人相关的职业道德和行为金融，列出本仓库已覆盖的内容和对加拿大长期个人投资者最重要的 10 项缺失（行为偏差清单、长寿风险、人力资本与保险、顾问利益冲突、资金/时间加权回报等）及建议补充位置；每补完一项即划掉并注明文件和 commit。
+*Compares this repo against CFA Level I/II portfolio management, quantitative methods, personally relevant ethics and behavioral finance, listing what is covered and the 10 gaps most important to a Canadian long-term individual investor (bias checklist, longevity risk, human capital and insurance, advisor conflicts, money- vs time-weighted returns, and more) with suggested placement; each gap is struck through with its file and commit once filled.*
+
+[cfa-gap-analysis.md](cfa-gap-analysis.md)
+
 ---
 
 信息整理，不是买卖建议。
