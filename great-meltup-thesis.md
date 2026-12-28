@@ -120,3 +120,53 @@
 仅供信息参考，不构成投资建议。叙事材料中的机制描述与极端情景框架仅作逻辑参考，不代表预测或必然结果。所有资产均可能亏损。过往关系不保证未来结果。本金存在风险。
 
 *Informational only. Not investment advice. Mechanism descriptions and extreme-scenario framing from discussion materials are for logical reference only and do not constitute forecasts or inevitable outcomes. All assets can lose value. Past relationships do not guarantee future results. Principal is at risk.*
+
+---
+
+## 附录：README 拆分前原文
+## Appendix: Original README Text Before the Split
+
+> 以下为拆分前 `README.md` 中该章节的原文，逐字保留，未改写。
+> *Verbatim text of this section from `README.md` before the split; preserved unchanged.*
+
+## 一、为什么要投资
+## Why Invest
+
+**钱放着不动，购买力会悄悄缩水。**
+我们日常用的法币长期会贬值，同样一笔钱过些年能买到的东西会变少。“不投资”并不是零风险，而是默默接受实际购买力流失。
+*Fiat money loses purchasing power over time. Doing nothing is not a neutral choice—it quietly erodes your real purchasing power.*
+
+**把闲置储蓄变成生产性资本。**
+投资，是把暂时不用的钱交给能创造价值的企业与资产，让它们扩大生产、研发产品、产生利润或现金流，使你分享经济增长的成果。
+*Investing turns idle savings into productive capital, letting you share in real economic growth and cash flows.*
+
+**复利既能滚雪球，也会放大拖延的代价。**
+收益留在资产里继续生息，时间越长雪球越大；反过来，购买力的流失同样按复利累积。越早开始，时间越站在你这一边。
+*Compounding grows your snowball when returns earn returns—and erodes idle cash just as relentlessly. The earlier you start, the more time works for you.*
+
+**对抗通胀，守住生活水准。**
+政府公布的 CPI（居民消费价格指数）往往低于普通人日常生活里的真实体感通胀。持有能随经济增长与物价上升而增值、或能持续分红的资产，是让财富真正跑赢生活成本最可靠的路径。
+*Official government CPI (Consumer Price Index) figures often understate the inflation people actually feel in daily life. Owning assets that grow with the economy and rising prices, or generate steady income, is the most reliable way to truly stay ahead of living costs.*
+
+**时间换空间，普通人也能赢。**
+投资不是天才或短线交易者的游戏。短期涨跌无人能稳准预测，但拉长周期后，波动会被摊薄、复利会接管——尽早开始、留在市场，就是最强大的优势。
+*Investing isn't a contest for geniuses or market timers. Short-term swings are unpredictable, but over long horizons volatility fades and compounding takes over—starting early and staying invested is your biggest edge.*
+
+**一句话：**
+投资，是把今天不用的钱变成生产性资本，借助复利和时间保持手中财富的购买力，对抗通胀，为财务独立和退休做准备。
+**In one sentence:** Investing turns money you don't need today into productive capital, using compounding and time to preserve the purchasing power of your wealth, fight inflation, and prepare for financial independence and retirement.
+
+## 三、底层信念
+## Core Beliefs
+
+- **通胀是结构性常态，通缩不是政策出路**：现代法币与黄金脱钩，货币供给随经济和财政需求持续扩张，长期温和通胀是货币体系的结构性特征。反观通缩，物价下跌会让消费推迟、投资冻结、债务的实际负担加重，经济极易陷入通缩螺旋——因此维持温和通胀，几乎是政策上唯一能让经济持续运转的选择。
+  *Inflation is structural; deflation isn't a viable path: Modern fiat currencies are unbacked by gold and expand with economic and fiscal needs. By contrast, deflation delays spending, freezes investment, and makes debt heavier in real terms, risking a deflationary spiral—making steady inflation the only workable policy path.*
+- **国债激增、MMT 视角与通胀的必然性**：各国主权债务持续攀升。从现代货币理论（MMT）等经济学视角看，主权货币发行国不会因缺钱而技术性违约，持续发债的真实约束是通胀。由于大幅加税或削减开支在政治和经济上都难以为继，靠通胀与名义增长慢慢稀释存量债务的实际负担，成为政府维持发债周转的核心机制。
+  *Rising sovereign debt, the MMT lens, and built-in inflation: Government debt keeps climbing worldwide. Through lenses such as Modern Monetary Theory (MMT), a sovereign currency issuer does not face technical default—inflation is the real constraint. Because steep tax hikes or deep spending cuts rarely last, letting inflation and nominal growth gradually erode real debt burdens is how governments keep issuing debt.*
+- **因此投资的出发点**：既然法币长期贬值是基准情形，投资不是为了赚快钱，而是把储蓄转化为能随经济与物价成长的生产性资产。没有人能持续可靠地择时，在市场里的时间远比猜时机重要（Time in the market beats timing the market）。
+  *The takeaway for investors: With fiat debasement as the baseline, investing is not about quick wins—it is about converting savings into productive assets and letting time in the market beat timing the market.*
+
+**最终结论：**「投资可以让你变成一个更好的人」——核心在于长期复利增长带来的确定性。当你拥有稳定、可预期的每月股息与分红收入作为底气，心态会更从容，不会因为日常小事焦虑争吵，也不会变得斤斤计较、吝啬小气，这种松弛和笃定会自然延伸到生活与人际关系里。
+*Final takeaway: "Investing makes you a better person." At the core is the certainty that comes from long-term compounding. When you have steady, predictable monthly dividends and distributions to rely on, your mindset settles—you stop arguing over small things or growing stingy, and that calm, generous outlook naturally carries over into daily life and relationships.*
+
+[为什么要投资](sections/why-invest.md) · [底层信念](sections/core-beliefs.md) · [返回 README](README.md)

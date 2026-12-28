@@ -191,3 +191,26 @@
 
 仅供信息参考，不是投资或税务建议。本金存在亏损风险。
 *Informational only. Not investment or tax advice. Principal is at risk.*
+
+---
+
+## 附录：README 拆分前原文
+## Appendix: Original README Text Before the Split
+
+> 以下为拆分前 `README.md` 中该章节的原文，逐字保留，未改写。
+> *Verbatim text of this section from `README.md` before the split; preserved unchanged.*
+
+## 七、卖出纪律（怎么卖）
+## Selling Discipline: When to Sell
+
+卖出不是为了猜顶或择时，只有两个明确触发条件：**需要现金时**，以及**持仓偏离资产配置目标比例时**。
+*Selling is never about calling a top or timing the market; it has two clear triggers: **when you need cash** and **when holdings drift off your target asset allocation**.*
+
+- **偏离再平衡（Threshold rebalancing）**：一般当某类资产偏离目标比例达到 **10–20%** 时触发再平衡，减持超配部分、拉回目标权重。
+  *Threshold rebalancing: generally, once an asset class drifts **10–20%** from its target weight, trim the overweight portion back toward target.*
+- **定期再平衡（Calendar rebalancing，备选参考）**：也可按固定日历节奏（每季度、半年或每年一次）检查并再平衡，省去日常盯盘、减少主观干扰。
+  *Calendar rebalancing (alternative reference): rebalance on a fixed schedule—quarterly, semi-annually, or annually—to avoid constant monitoring and keep emotions out.*
+- **需要现金时的顺序（Order when raising cash）**：先从**短期政府债券（short-term government bonds）**取钱应急，避免在市场低点被迫急卖风险资产；之后再慢慢通过**反向 DCA（reverse DCA）**，按再平衡原则分批卖出超配（overweight / off-target）过多的资产，既补回安全垫，又顺势恢复目标配置。
+  *Order when raising cash: draw from **short-term government bonds** first so you never have to fire-sell risk assets in a downturn; then gradually trim the most overweight / off-target holdings via **reverse DCA** to replenish your buffer and restore target weights.*
+
+[返回章节摘要](sections/selling-discipline.md) · [返回 README](README.md)

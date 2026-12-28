@@ -233,3 +233,35 @@
 16. `My Income Portfolio & Investing Strategy...If I was STILL a Canadian Resident.srt`
 
 > 信息整理，不是买卖建议。
+
+---
+
+## 附录：README 拆分前原文
+## Appendix: Original README Text Before the Split
+
+> 以下为拆分前 `README.md` 中该章节的原文，逐字保留，未改写。
+> *Verbatim text of this section from `README.md` before the split; preserved unchanged.*
+
+## 九、收息策略：收息型 ETF
+## Income Strategy: Yield-Focused ETFs
+
+解决“不卖出也能获得现金流”的问题：通过持有分散的收息型 ETF（如分红 ETF 或备兑看涨 / covered call 策略 ETF——即在持有股票的同时卖出看涨期权换取权利金收入），定期获得分配，支撑日常开支、再投资与逢低加仓。
+*This solves getting cash flow without selling: diversified income ETFs (such as dividend ETFs or covered-call ETFs—which hold stocks while selling call options for option-premium income) pay regular distributions to fund living expenses, reinvestment, and dip buying.*
+
+**客观视角（Balanced Perspective）：**
+- **部分分红 / 收息型 ETF 的长期总收益（含分红再投资）可以接近宽基指数**，在需要现金流或希望平滑心理波动时，值得纳入组合考虑。
+  *Some dividend and income-oriented ETFs have delivered long-term total returns (with distributions reinvested) close to broad market indexes, making them worth considering when you value steady cash flow or smoother psychology.*
+- **看总回报，不只看分红率；也并非所有阶段都必配**：高分红率不等于高总回报，也不保本——下跌时净值同样会回撤，备兑看涨策略在单边大涨时上行空间会被部分封顶。年轻纯积累期、暂不需要现金流的人，完全可以不配置或少配置。
+  *Judge by total return, not headline yield—and know it is optional: high yield does not guarantee high total return or principal protection; drawdowns still happen, and covered-call strategies cap part of the upside in sharp rallies. During early accumulation years when cash flow isn't needed, income ETFs are entirely optional.*
+
+**为什么有效（Why it works）：**
+- **持续现金流（Ongoing cash flow）**：定期到账的现金流直接覆盖开支或再投资，不用靠卖份额换钱。
+  *Ongoing cash flow: regular distributions cover expenses or reinvestment directly without selling shares.*
+- **适配免税 / 延税账户（Best in tax-sheltered accounts）**：高分红资产最适合放在免税或延税账户（如加拿大的 TFSA、RRSP，或其他地区的同类账户）中持有，避免高频派息带来税务拖累。
+  *Best in tax-sheltered accounts: high-distribution assets work best inside tax-sheltered accounts (such as TFSA or RRSP in Canada, or local equivalents) to avoid tax drag on frequent payouts.*
+- **化解“卖出时机 / 收益率顺序风险”（Solves exit-timing & sequence-of-returns risk）**：投资中最容易毁掉复利的，是在市场低谷被迫卖资产换钱；持续现金流让你不必在最差时点变现，守住多年积累的成果。
+  *Solves exit-timing & sequence-of-returns risk: being forced to liquidate at a market bottom can undo years of gains; steady payouts keep you from selling at the worst time.*
+- **缓解波动恐惧（Eases fear of volatility）**：知道下个月依然有现金流进账，面对回撤和震荡时心态更稳，不容易因恐慌而在下跌中被洗出去。
+  *Eases fear of volatility: knowing another distribution arrives next month calms your nerves through drawdowns and helps you stay invested through downturns.*
+
+[返回章节摘要](sections/income-strategy.md) · [返回 README](README.md)

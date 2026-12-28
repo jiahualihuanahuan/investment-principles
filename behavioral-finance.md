@@ -54,3 +54,36 @@
 
 仅供信息参考，不是投资建议。心理偏差普遍存在，规则只能降低而非消除其影响。本金存在亏损风险。
 *Informational only. Not investment advice. Biases are widespread; rules reduce but do not eliminate their impact. Principal is at risk.*
+
+---
+
+## 附录：README 拆分前原文
+## Appendix: Original README Text Before the Split
+
+> 以下为拆分前 `README.md` 中该章节的原文，逐字保留，未改写。
+> *Verbatim text of this section from `README.md` before the split; preserved unchanged.*
+
+## 十、熊市心态与不动原则
+## Bear Market Mindset & The Power of Doing Nothing
+
+- **熊市心态（Bear Market Mindset）**：我们平时买商品都喜欢打折，可一旦资产打折、价格下跌，反而往往接受不了、容易恐慌。其实，只要你清楚自己投资的底层资产是什么，并且相信它们长期会继续健康发展，就不需要害怕——熊市不是终点，而是用更低价格积累同样优质资产的窗口。保持平常心，继续用闲钱按照 DCA 定投稳步投入即可。
+  *Bear Market Mindset: We all love discounts when shopping, yet when assets go on sale, we often struggle to accept it and panic. As long as you understand the underlying assets you own and believe they will continue to thrive over the long run, there is no reason to fear—a bear market is not the end, but a window to accumulate quality assets at lower prices. Stay calm and keep investing spare cash steadily via DCA.*
+- **没有触发条件时，等着、别动（The Power of Doing Nothing）**：当所有资产都在跌、但既不需要用钱也没触发规则时，不动往往比任何操作都强。
+  *When everything is falling and no rule has been triggered, sit tight and wait—doing nothing beats making an emotional move.*
+- **投资成长的三步（Three stages of investor growth）**：第一步，大跌时不卖出；第二步，大跌时敢买入；第三步，大跌时按当初定的rebalance规则卖出短期国债、买入风险资产，大涨时按当初定的rebalance规则卖出风险资产、买入短期国债。能稳稳做到第一步，你就已经跑赢了绝大多数被情绪牵着走的操作——每一步都值得给自己一点掌声。
+  *Three stages of investor growth: Stage 1, don't sell in a crash; Stage 2, buy in a crash; Stage 3, buy in a crash and trim gradually into rallies. Simply mastering Stage 1 already puts you ahead of most emotional decisions—give yourself credit at every step.*
+
+## 十一、投资心态
+## Investor Mindset
+
+长期跑赢的关键，不是找到神级标的，而是让前面所有规则在市场最吵、情绪最乱的时候依然被执行。警惕几种常见心理陷阱（追高怕错过 FOMO、只盯着买入成本价、下跌时因损失厌恶而恐慌割肉）；每次想临时改主意前，先过三问：
+*Long-term success isn't about finding a magic ticker—it is about keeping the rules above intact when markets are loudest. Watch out for common traps (FOMO chasing rallies, anchoring to your purchase price, or panic-selling from loss aversion). Before any impulsive move, run a three-question check:*
+
+1. **我真的懂底层资产吗？** 分清投资与投机，不碰看不懂的杠杆神话和短期排名。
+   *Do I actually understand what I own? Separate investing from speculation, and ignore leverage myths or short-term leaderboards.*
+2. **这符合我事先写好的规则吗？** 规则是在冷静时为慌乱的自己写好的护栏。
+   *Does this match the rules I wrote in advance? Rules are guardrails written by your calm self to protect your anxious self.*
+3. **睡一晚再决定行不行？** 真正的好机会和好策略，从不差这 24 小时。坚持简单、正确的事，时间会给你答案。
+   *Can this wait until tomorrow? Good strategies never expire overnight. Keep doing simple, sound things—time will reward your patience.*
+
+[熊市心态与不动原则](sections/bear-market-mindset.md) · [投资心态](sections/investor-mindset.md) · [返回 README](README.md)
