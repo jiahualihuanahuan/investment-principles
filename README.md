@@ -280,6 +280,14 @@ Black-Litterman 用贝叶斯方法把市场均衡隐含回报与投资者观点�
 
 [active-ventures-vs-passive.md](active-ventures-vs-passive.md)
 
+### 拥有的真实成本：自住房、投资房与汽车
+### The True Cost of Ownership: Primary Residence, Rental Property, and Cars
+
+用 2026 年安省与多伦多税率拆解 100 万加元自住房、100 万加元出租房及三档汽车的一次性税费、年度固定开支、折旧与机会成本，并对比同样 20 万加元十年后在买房、买车与投资指数 ETF 之间的净值差距。
+*Breaks down upfront taxes, annual holding costs, depreciation, and opportunity cost for a $1,000,000 Toronto primary residence, a $1,000,000 rental property, and three car price tiers using 2026 Ontario/Toronto rates, and compares $200,000 over ten years across housing, cars, and an index ETF.*
+
+[cost-of-ownership.md](cost-of-ownership.md)
+
 ---
 
 信息整理，不是买卖建议。
