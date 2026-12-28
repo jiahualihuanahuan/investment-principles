@@ -224,3 +224,6 @@
 
 - [货币风险：加拿大投资者的汇率敞口](currency-risk.md)  
   *Currency Risk: FX Exposure for Canadian Investors*
+
+- [回报顺序风险：退休提款期的顺序本身就是风险](sequence-of-returns-risk.md)  
+  *Sequence of Returns Risk: In Retirement, the Order Itself Is a Risk*
