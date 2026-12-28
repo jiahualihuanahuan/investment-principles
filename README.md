@@ -323,6 +323,14 @@ Black-Litterman 用贝叶斯方法把市场均衡隐含回报与投资者观点�
 
 [estate-planning-canada.md](estate-planning-canada.md)
 
+### 投资政策声明（IPS）：行业标准、自测问卷与个人模板
+### Investment Policy Statement (IPS): Standards, Questionnaire & Template
+
+按 CFA 行业惯例梳理个人版 IPS 的标准结构（目标、风险、投资范围与禁止技术分析、配置与再平衡、流动性、税务与治理），附 13 题自测问卷（映射到五档资产配置）、可直接填写的空白模板及全仓库交叉引用地图。
+*Outlines a personal IPS following CFA industry standards (return objective, risk tolerance, investment universe including the no-technical-analysis rule, allocation & rebalancing, liquidity, tax, and governance), with a 13-question self-assessment mapped to the five allocation tiers, a fillable blank template, and a cross-reference map to the rest of the repo.*
+
+[investment-policy-statement.md](investment-policy-statement.md)
+
 ---
 
 信息整理，不是买卖建议。
