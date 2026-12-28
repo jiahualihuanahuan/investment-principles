@@ -221,3 +221,6 @@
 
 - [遗产规划与受益人指定](estate-beneficiary.md)  
   *Estate Planning and Beneficiary Designations*
+
+- [货币风险：加拿大投资者的汇率敞口](currency-risk.md)  
+  *Currency Risk: FX Exposure for Canadian Investors*
