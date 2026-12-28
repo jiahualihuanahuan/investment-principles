@@ -27,7 +27,7 @@
 ## 1. 触发条件
 ## Trigger Conditions
 
-**统一阈值规则：** 当资产权重相对目标权重的绝对百分点偏离（absolute percentage-point drift）达到以下阈值时，恢复目标权重：**每日可交易的流动性资产为 10%**，**私募另类 / 非流动性资产为 20%**。
+**统一阈值规则：** 当资产权重相对目标权重的绝对百分点偏离（absolute percentage-point drift）达到以下阈值时，恢复目标权重：**每日可交易的流动性资产为 10 个绝对百分点**，**私募另类 / 非流动性资产为 20 个绝对百分点**。
 
 - **定期再平衡（Time-based / calendar rebalancing）**：在固定日期恢复目标权重。
 - **阈值再平衡（Threshold-based rebalancing）**：达到上述统一阈值时恢复目标权重。

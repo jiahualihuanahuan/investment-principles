@@ -1,7 +1,13 @@
 #!/usr/bin/env python3
 """
-Commodities Spot vs. Producer Equity Analysis & Dynamic Allocation Backtest
-大宗商品现货与矿股/生产商股票历史比值、周期表现与动态配置回测脚本
+Commodities Spot vs. Producer Equity Analysis & Static Allocation Backtest
+大宗商品现货与矿股/生产商股票历史比值、通胀周期表现与静态配置回测脚本
+
+Scope: historical producer-to-spot ratios, relative performance in high- vs
+low-inflation periods (US CPI YoY), and a static comparison of 100% spot,
+100% producer and a fixed 70/30 spot/producer mix (monthly rebalance).
+No technical-analysis signals are used. Commodity allocation keeps total
+exposure unchanged and only adjusts the spot vs miner/related-equity split.
 
 Data sources:
 - Yahoo Finance (yfinance, auto_adjust=True Adjusted Close)
@@ -32,12 +38,14 @@ import yfinance as yf
 # =============================================================================
 START_DATE = "2004-01-01"
 CPI_HIGH_THRESHOLD = 3.0        # CPI YoY >= 3.0% -> Inflationary regime
-SMA_WINDOW = 200                # 200-day moving average for trend / Risk-On
 STATIC_SPOT_WEIGHT = 0.70       # Static 70% Spot / 30% Producer
-DYN_BULL_SPOT_WEIGHT = 0.50     # Dynamic Uptrend: 50% Spot / 50% Producer
-DYN_BEAR_SPOT_WEIGHT = 0.85     # Dynamic Downtrend (Conservative): 85% Spot / 15% Producer
-DYN_AGG_BEAR_SPOT_WEIGHT = 1.00 # Dynamic Downtrend (Aggressive): 100% Spot / 0% Producer
-TX_COST_BPS = 10.0              # 10 bps one-way transaction cost sensitivity
+# Static backtest sample start (样本起点), per pair: the first trading day on which
+# both legs of the pair have prices (after the pair's own min_date, if any).
+# This is the sample start of the static comparison quoted in
+# commodities-allocation.md; it is NOT an indicator warm-up. Set a date string
+# "YYYY-MM-DD" to start every pair no earlier than that date; None keeps each
+# pair's own first common trading day.
+STATIC_SAMPLE_START: str | None = None
 TRADING_DAYS = 252
 
 REPO_DIR = os.path.dirname(os.path.abspath(__file__))
@@ -114,7 +122,6 @@ def fetch_market_data() -> Tuple[pd.DataFrame, pd.Series]:
         "SRUUF", "URNM", "URA", "CCJ",
         "LIT", "ALB", "SQM",
         "BTC-USD", "IBIT", "MARA", "RIOT", "WGMI",
-        "SPY", "^VIX",
     ]
     raw = yf.download(tickers, start=START_DATE, auto_adjust=True, progress=False)["Close"]
     if isinstance(raw, pd.Series):
@@ -185,40 +192,37 @@ def backtest_pair(
     spot: pd.Series,
     prod: pd.Series,
     static_spot_w: float = STATIC_SPOT_WEIGHT,
-    dyn_bull_spot_w: float = DYN_BULL_SPOT_WEIGHT,
-    dyn_bear_spot_w: float = DYN_BEAR_SPOT_WEIGHT,
-    tx_bps: float = TX_COST_BPS,
+    sample_start: str | None = STATIC_SAMPLE_START,
 ) -> Tuple[pd.DataFrame, Dict[str, Dict[str, float]]]:
+    """Backtest 100% spot, 100% producer and the static spot/producer mix.
+
+    The sample starts at `sample_start` (STATIC_SAMPLE_START) or, when that is
+    None, at the pair's first common trading day. The first daily return is the
+    one ending on the second trading day of the sample.
+    """
     df = pd.concat([spot.rename("spot"), prod.rename("prod")], axis=1).dropna()
+    if sample_start is not None:
+        df = df.loc[sample_start:]
     rets = df.pct_change().dropna()
-    sma200 = df["spot"].rolling(SMA_WINDOW).mean()
-    # Lag trend signal by 1 day to eliminate look-ahead bias
-    bull_signal = (df["spot"] > sma200).shift(1).reindex(rets.index)
-    valid_idx = bull_signal.dropna().index
-    rets = rets.loc[valid_idx]
-    bull_signal = bull_signal.loc[valid_idx].astype(bool)
 
     # Monthly rebalance dates (first trading day of each new month)
     month_change = rets.index.to_series().dt.to_period("M").ne(
         rets.index.to_series().dt.to_period("M").shift(1)
     )
 
-    def simulate_weights(target_spot_w: pd.Series, apply_cost: bool = False) -> Tuple[pd.Series, float]:
+    def simulate_weights(target_spot_w: pd.Series) -> Tuple[pd.Series, float]:
         w_spot = float(target_spot_w.iloc[0])
         port_rets = []
         total_turnover = 0.0
         for dt, row in rets.iterrows():
             r_s = float(row["spot"])
             r_p = float(row["prod"])
-            cost = 0.0
             if bool(month_change.loc[dt]):
                 tgt = float(target_spot_w.loc[dt])
                 turnover = abs(tgt - w_spot)
                 total_turnover += turnover
-                if apply_cost:
-                    cost = turnover * 2.0 * (tx_bps / 10000.0)
                 w_spot = tgt
-            pr = w_spot * r_s + (1.0 - w_spot) * r_p - cost
+            pr = w_spot * r_s + (1.0 - w_spot) * r_p
             port_rets.append(pr)
             # Drift weights after daily return
             denom = 1.0 + w_spot * r_s + (1.0 - w_spot) * r_p
@@ -230,25 +234,15 @@ def backtest_pair(
         return s, round(ann_turnover, 1)
 
     w_static = pd.Series(static_spot_w, index=rets.index)
-    w_dyn_cons = pd.Series(np.where(bull_signal, dyn_bull_spot_w, dyn_bear_spot_w), index=rets.index)
-    w_dyn_agg = pd.Series(np.where(bull_signal, dyn_bull_spot_w, DYN_AGG_BEAR_SPOT_WEIGHT), index=rets.index)
 
     r_spot = rets["spot"]
     r_prod = rets["prod"]
-    r_static, to_static = simulate_weights(w_static, apply_cost=False)
-    r_dyn_cons, to_dyn_cons = simulate_weights(w_dyn_cons, apply_cost=False)
-    r_dyn_cons_net, _ = simulate_weights(w_dyn_cons, apply_cost=True)
-    r_dyn_agg, to_dyn_agg = simulate_weights(w_dyn_agg, apply_cost=False)
-    r_dyn_agg_net, _ = simulate_weights(w_dyn_agg, apply_cost=True)
+    r_static, to_static = simulate_weights(w_static)
 
     strat_rets = pd.DataFrame({
         "100% Spot": r_spot,
         "100% Producer": r_prod,
         "Static 70/30": r_static,
-        "Dynamic 50/50-85/15": r_dyn_cons,
-        "Dynamic 50/50-85/15 (Net 10bps)": r_dyn_cons_net,
-        "Dynamic 50/50-100/0": r_dyn_agg,
-        "Dynamic 50/50-100/0 (Net 10bps)": r_dyn_agg_net,
     })
 
     metrics = {}
@@ -256,10 +250,6 @@ def backtest_pair(
         "100% Spot": 0.0,
         "100% Producer": 0.0,
         "Static 70/30": to_static,
-        "Dynamic 50/50-85/15": to_dyn_cons,
-        "Dynamic 50/50-85/15 (Net 10bps)": to_dyn_cons,
-        "Dynamic 50/50-100/0": to_dyn_agg,
-        "Dynamic 50/50-100/0 (Net 10bps)": to_dyn_agg,
     }
     for col in strat_rets.columns:
         m = compute_perf_metrics(strat_rets[col])
@@ -269,18 +259,15 @@ def backtest_pair(
     return strat_rets, metrics
 
 
-def analyze_regimes(
+def analyze_inflation_regimes(
     spot: pd.Series,
     prod: pd.Series,
     cpi_daily: pd.Series,
-    spy_bull: pd.Series,
 ) -> Dict[str, Dict[str, float]]:
+    """Producer-minus-spot annualized excess return in high- vs low-inflation periods."""
     df = pd.concat([spot.rename("spot"), prod.rename("prod")], axis=1).dropna()
     rets = df.pct_change().dropna()
-    sma200 = df["spot"].rolling(SMA_WINDOW).mean()
-    comm_bull = (df["spot"] > sma200).shift(1).reindex(rets.index)
     cpi = cpi_daily.reindex(rets.index)
-    spy_b = spy_bull.reindex(rets.index)
 
     def reg_stats(mask: pd.Series) -> Dict[str, float]:
         m = mask.fillna(False)
@@ -297,21 +284,16 @@ def analyze_regimes(
         }
 
     return {
-        "comm_bull": reg_stats(comm_bull == True),
-        "comm_bear_flat": reg_stats(comm_bull == False),
         "inflation_high": reg_stats(cpi >= CPI_HIGH_THRESHOLD),
         "inflation_low": reg_stats(cpi < CPI_HIGH_THRESHOLD),
-        "risk_on": reg_stats(spy_b == True),
-        "risk_off": reg_stats(spy_b == False),
     }
 
 
 def make_charts(
     raw: pd.DataFrame,
     cpi_daily: pd.Series,
-    results: Dict[str, dict],
-    gold_strat_rets: pd.DataFrame,
 ) -> None:
+    """Chart 1: normalized producer-to-spot ratios for the six core categories."""
     os.makedirs(ASSET_DIR, exist_ok=True)
     footer_txt = "Historical/Simulated Data, Not Investment Advice (模拟数据/历史数据，非投资建议) | Source: Yahoo Finance & FRED (CPIAUCSL)"
 
@@ -385,152 +367,11 @@ def make_charts(
     fig.savefig(os.path.join(ASSET_DIR, "producer_to_spot_ratios.png"), dpi=180, bbox_inches="tight")
     plt.close(fig)
 
-    # -------------------------------------------------------------------------
-    # Chart 2: Regime Excess Return (Producer minus Spot, Annualized %)
-    # -------------------------------------------------------------------------
-    regime_keys = [
-        ("gold_gdx", "Gold\nGDX/GLD"),
-        ("silver_sil", "Silver\nSIL/SLV"),
-        ("copper_cper", "Copper\nCOPX/CPER"),
-        ("oil_clf", "Oil\nXLE/WTI"),
-        ("uranium_urnm", "Uranium\nURNM/SRUUF"),
-        ("lithium_alb", "Lithium*\nALB/LIT"),
-        ("crypto_wgmi", "BTC\nWGMI/BTC"),
-    ]
-    x = np.arange(len(regime_keys))
-    width = 0.36
-
-    fig, axes = plt.subplots(1, 3, figsize=(15.5, 5.2), constrained_layout=True, sharey=False)
-    panels = [
-        ("A. Commodity Trend (Spot vs 200D SMA)", "comm_bull", "comm_bear_flat", "Uptrend (>200D)", "Bear/Flat (<=200D)", COLORS["teal"], COLORS["crimson"]),
-        ("B. Inflation Regime (US CPI YoY)", "inflation_high", "inflation_low", "High Infl. (>=3%)", "Low Infl. (<3%)", COLORS["copper"], COLORS["slate"]),
-        ("C. Equity Risk Regime (SPY vs 200D SMA)", "risk_on", "risk_off", "Risk-On (SPY>200D)", "Risk-Off (SPY<=200D)", COLORS["navy"], COLORS["gold"]),
-    ]
-
-    for ax, (ptitle, k1, k2, l1, l2, c1, c2) in zip(axes, panels):
-        v1 = [results[k]["regimes"][k1].get("excess_prod_minus_spot_pct", 0.0) for k, _ in regime_keys]
-        v2 = [results[k]["regimes"][k2].get("excess_prod_minus_spot_pct", 0.0) for k, _ in regime_keys]
-        ax.bar(x - width / 2, v1, width, label=l1, color=c1, alpha=0.9)
-        ax.bar(x + width / 2, v2, width, label=l2, color=c2, alpha=0.85)
-        ax.axhline(0, color="#1F2937", lw=0.9)
-        ax.set_title(ptitle, fontsize=10.5, fontweight="bold", color="#1A202C")
-        ax.set_xticks(x)
-        ax.set_xticklabels([lbl for _, lbl in regime_keys], fontsize=7.3)
-        ax.set_ylabel("Ann. Excess Return: Producer - Spot (%)", fontsize=8.5)
-        ax.grid(True, axis="y", color=COLORS["grid"], lw=0.6)
-        ax.spines["top"].set_visible(False)
-        ax.spines["right"].set_visible(False)
-        ax.legend(fontsize=8, frameon=True, facecolor="white", edgecolor=COLORS["grid"])
-
-    fig.suptitle(
-        "Producer Equity minus Spot Annualized Excess Return by Market Regime (%)",
-        fontsize=13.5, fontweight="bold", color="#111827",
-    )
-    fig.text(0.5, -0.02, footer_txt + " | *LIT is a battery/equity ETF, not spot lithium",
-             ha="center", va="top", fontsize=8.5, color="#4B5563")
-    fig.savefig(os.path.join(ASSET_DIR, "regime_excess_returns.png"), dpi=180, bbox_inches="tight")
-    plt.close(fig)
-
-    # -------------------------------------------------------------------------
-    # Chart 3: Gold Dynamic Backtest Equity Curve + Drawdown + Cross-Commodity Sharpe
-    # -------------------------------------------------------------------------
-    fig = plt.figure(figsize=(15, 8.2), constrained_layout=True)
-    gs = fig.add_gridspec(2, 2, height_ratios=[1.3, 1.0], width_ratios=[1.35, 1.0])
-    ax_eq = fig.add_subplot(gs[0, 0])
-    ax_dd = fig.add_subplot(gs[1, 0], sharex=ax_eq)
-    ax_sh = fig.add_subplot(gs[0, 1])
-    ax_mdd = fig.add_subplot(gs[1, 1])
-
-    plot_strats = [
-        ("100% Spot", "100% GLD (Spot)", COLORS["gold"], 1.9, "-"),
-        ("100% Producer", "100% GDX (Miners)", COLORS["crimson"], 1.3, "--"),
-        ("Static 70/30", "Static 70/30 GLD/GDX", COLORS["slate"], 1.6, "-"),
-        ("Dynamic 50/50-85/15", "Dynamic 50/50 <-> 85/15", COLORS["navy"], 2.0, "-"),
-        ("Dynamic 50/50-100/0", "Dynamic 50/50 <-> 100/0", COLORS["teal"], 1.6, "-."),
-    ]
-    for col, lbl, clr, lw, ls in plot_strats:
-        eq = (1.0 + gold_strat_rets[col]).cumprod() * 100.0
-        dd = (eq / eq.cummax() - 1.0) * 100.0
-        ax_eq.plot(eq.index, eq.values, label=lbl, color=clr, lw=lw, ls=ls)
-        ax_dd.plot(dd.index, dd.values, label=lbl, color=clr, lw=lw * 0.85, ls=ls)
-
-    ax_eq.set_yscale("log")
-    ax_eq.set_title("Gold (GLD + GDX): Historical Equity Curve (Log Scale, Base=100)", fontsize=11, fontweight="bold")
-    ax_eq.set_ylabel("Portfolio Value (Log)")
-    ax_eq.grid(True, color=COLORS["grid"], lw=0.6)
-    ax_eq.spines["top"].set_visible(False)
-    ax_eq.spines["right"].set_visible(False)
-    ax_eq.legend(fontsize=8, loc="upper left", frameon=True, facecolor="white", edgecolor=COLORS["grid"])
-
-    ax_dd.set_title("Gold (GLD + GDX): Historical Drawdown (%)", fontsize=10.5, fontweight="bold")
-    ax_dd.set_ylabel("Drawdown (%)")
-    ax_dd.grid(True, color=COLORS["grid"], lw=0.6)
-    ax_dd.spines["top"].set_visible(False)
-    ax_dd.spines["right"].set_visible(False)
-
-    # Right panels: Cross-commodity Sharpe (Rf=0) and Max Drawdown comparison
-    bt_keys = [
-        ("gold_gdx", "Gold\nGLD/GDX"),
-        ("silver_sil", "Silver\nSLV/SIL"),
-        ("copper_cper", "Copper\nCPER/COPX"),
-        ("oil_clf", "Oil\nCL=F/XLE"),
-        ("uranium_urnm", "Uranium\nSRUUF/URNM"),
-        ("crypto_wgmi", "BTC\nBTC/WGMI"),
-    ]
-    bx = np.arange(len(bt_keys))
-    bw = 0.2
-    comp_strats = [
-        ("100% Spot", "100% Spot", COLORS["gold"]),
-        ("100% Producer", "100% Producer", COLORS["crimson"]),
-        ("Static 70/30", "Static 70/30", COLORS["slate"]),
-        ("Dynamic 50/50-85/15", "Dynamic 50/50-85/15", COLORS["navy"]),
-    ]
-
-    for i, (sk, slbl, sclr) in enumerate(comp_strats):
-        offset = (i - 1.5) * bw
-        sh_vals = [results[k]["backtest"][sk]["sharpe_rf0"] for k, _ in bt_keys]
-        dd_vals = [abs(results[k]["backtest"][sk]["max_dd_pct"]) for k, _ in bt_keys]
-        ax_sh.bar(bx + offset, sh_vals, bw, label=slbl, color=sclr, alpha=0.9)
-        ax_mdd.bar(bx + offset, dd_vals, bw, label=slbl, color=sclr, alpha=0.9)
-
-    ax_sh.set_title("Cross-Commodity Risk-Adjusted Return (Sharpe, Rf=0)", fontsize=10.5, fontweight="bold")
-    ax_sh.set_xticks(bx)
-    ax_sh.set_xticklabels([lbl for _, lbl in bt_keys], fontsize=8)
-    ax_sh.set_ylabel("Sharpe Ratio")
-    ax_sh.axhline(0, color="#1F2937", lw=0.8)
-    ax_sh.grid(True, axis="y", color=COLORS["grid"], lw=0.6)
-    ax_sh.spines["top"].set_visible(False)
-    ax_sh.spines["right"].set_visible(False)
-    ax_sh.set_ylim(0, 0.65)
-    ax_sh.legend(fontsize=7.5, ncol=2, loc="upper right", frameon=True, facecolor="white", edgecolor=COLORS["grid"])
-
-    ax_mdd.set_title("Cross-Commodity Max Drawdown Magnitude (%)", fontsize=10.5, fontweight="bold")
-    ax_mdd.set_xticks(bx)
-    ax_mdd.set_xticklabels([lbl for _, lbl in bt_keys], fontsize=8)
-    ax_mdd.set_ylabel("Max Drawdown (|%|)")
-    ax_mdd.grid(True, axis="y", color=COLORS["grid"], lw=0.6)
-    ax_mdd.spines["top"].set_visible(False)
-    ax_mdd.spines["right"].set_visible(False)
-
-    fig.suptitle(
-        "Static vs. Dynamic Spot+Producer Allocation Backtest (Monthly Rebalance, 200D SMA Signal)",
-        fontsize=13.5, fontweight="bold", color="#111827",
-    )
-    fig.text(0.5, -0.015, footer_txt, ha="center", va="top", fontsize=8.5, color="#4B5563")
-    fig.savefig(os.path.join(ASSET_DIR, "dynamic_backtest_comparison.png"), dpi=180, bbox_inches="tight")
-    plt.close(fig)
-
 
 def main() -> None:
     os.makedirs(ASSET_DIR, exist_ok=True)
     raw, cpi_daily = fetch_market_data()
-    spy_clean = raw["SPY"].dropna()
-    spy_sma200 = spy_clean.rolling(SMA_WINDOW).mean()
-    spy_bull = (spy_clean > spy_sma200).shift(1).reindex(raw.index, method="ffill")
-
     results: Dict[str, dict] = {}
-    gold_strat_rets: pd.DataFrame | None = None
-
     for spec in PAIRS:
         pair_df = raw[[spec.spot, spec.producer]].dropna()
         if spec.min_date:
@@ -538,11 +379,9 @@ def main() -> None:
         ratio = pair_df[spec.producer] / pair_df[spec.spot]
         norm = ratio / ratio.iloc[0] * 100.0
 
-        strat_rets, bt_metrics = backtest_pair(pair_df[spec.spot], pair_df[spec.producer])
-        if spec.key == "gold_gdx":
-            gold_strat_rets = strat_rets
+        _, bt_metrics = backtest_pair(pair_df[spec.spot], pair_df[spec.producer])
 
-        reg = analyze_regimes(pair_df[spec.spot], pair_df[spec.producer], cpi_daily, spy_bull)
+        reg = analyze_inflation_regimes(pair_df[spec.spot], pair_df[spec.producer], cpi_daily)
 
         results[spec.key] = {
             "category": spec.category,
@@ -577,8 +416,7 @@ def main() -> None:
     with open(SUMMARY_JSON, "w", encoding="utf-8") as f:
         json.dump(results, f, indent=2, ensure_ascii=False)
 
-    assert gold_strat_rets is not None
-    make_charts(raw, cpi_daily, results, gold_strat_rets)
+    make_charts(raw, cpi_daily)
     print("DONE. Saved summary to", SUMMARY_JSON)
 
     # Print concise verification summary
@@ -591,8 +429,8 @@ def main() -> None:
     print("\n=== BACKTEST SUMMARY (Core Pairs) ===")
     for k in ["gold_gdx", "gold_gdxj", "silver_sil", "copper_cper", "oil_uso", "oil_clf", "uranium_urnm", "lithium_alb", "crypto_wgmi", "crypto_basket"]:
         bt = results[k]["backtest"]
-        print(f"\n[{k}] ({results[k]['start_date']}..{results[k]['end_date']}, bt starts after 200D SMA)")
-        for sname in ["100% Spot", "100% Producer", "Static 70/30", "Dynamic 50/50-85/15", "Dynamic 50/50-85/15 (Net 10bps)", "Dynamic 50/50-100/0"]:
+        print(f"\n[{k}] ({results[k]['start_date']}..{results[k]['end_date']})")
+        for sname in ["100% Spot", "100% Producer", "Static 70/30"]:
             m = bt[sname]
             print(f"  {sname:32s}: CAGR={m['cagr_pct']:6.2f}% | Vol={m['ann_vol_pct']:5.2f}% | MaxDD={m['max_dd_pct']:7.2f}% | Sharpe={m['sharpe_rf0']:5.2f} | TO={m['ann_turnover_pct']:5.1f}%")
 
