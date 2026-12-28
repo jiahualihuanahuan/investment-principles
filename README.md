@@ -4,6 +4,9 @@
 Jenny 的投资原则目录：核心章节讲底层逻辑与纪律，专题展开具体主题。
 *Contents of Jenny's investment principles: core sections cover the underlying logic and discipline; topic notes go deeper on specific subjects.*
 
+**禁止技术分析**：本笔记不包含技术分析内容；框架的长期核心是三个问题：（1）敞口（exposure）——目标配置与实际偏离；（2）现金储备是否充足；（3）风险资产能否跑赢通胀。见 [sections/core-beliefs.md](sections/core-beliefs.md)。
+*No technical analysis: these notes contain no technical-analysis content. The framework's long-term core is three questions: (1) exposure—target allocation versus actual drift; (2) whether the cash reserve is sufficient; (3) whether risk assets can beat inflation. See [sections/core-beliefs.md](sections/core-beliefs.md).*
+
 ## 核心章节（Core Sections）
 
 ### 一、为什么要投资
@@ -25,8 +28,8 @@ Jenny 的投资原则目录：核心章节讲底层逻辑与纪律，专题展�
 ### 三、底层信念
 ### Core Beliefs
 
-法币体系下通胀是结构性常态，投资靠在市场中的时间而不是择时；长期投资者不在乎短期买贵买便宜，因为复利会稀释进场价差异。
-*Inflation is structural under fiat money, and investing relies on time in the market rather than timing; long-term investors do not worry about buying slightly high or low, because compounding dilutes entry-price differences.*
+法币体系下通胀是结构性常态，投资靠在市场中的时间而不是择时；长期投资者不在乎短期买贵买便宜，因为复利会稀释进场价差异。禁止技术分析；长期核心是三个问题：敞口（目标配置与实际偏离）、现金储备是否充足、风险资产能否跑赢通胀。
+*Inflation is structural under fiat money, and investing relies on time in the market rather than timing; long-term investors do not worry about buying slightly high or low, because compounding dilutes entry-price differences. No technical analysis; the long-term core is three questions: exposure (target allocation versus actual drift), whether the cash reserve is sufficient, and whether risk assets can beat inflation.*
 
 [sections/core-beliefs.md](sections/core-beliefs.md)
 
@@ -171,8 +174,8 @@ Jenny 的投资原则目录：核心章节讲底层逻辑与纪律，专题展�
 ### 大宗商品现货与生产商股票配置框架
 ### Commodities Allocation Framework: Spot vs. Producer Equities
 
-用历史数据比较六大类商品（贵金属、铜、原油、铀、锂、加密货币）的现货与生产商股票：黄金以现货为主（回测用 GLD，低费率可用 IAU / GLDM），原油以能源生产商为主，两者都不用 200 日均线切换；原油、铀和加密货币矿股均保留在同一框架中。
-*Compares spot and producer equities across commodity categories using historical data: gold is held mainly as spot (GLD in backtests, lower-fee IAU / GLDM otherwise) and oil mainly through energy producers, with no 200-day moving-average switching for either; oil, uranium, and crypto miners are all kept in the same framework.*
+用历史数据比较六大类商品（贵金属、铜、原油、铀、锂、加密货币）的现货与生产商股票，并按通胀周期比较两者的相对表现。商品配置不做技术分析择时：商品总敞口保持不变，只调整现货与矿企/相关股票（minor）的比例；比例算不出来就保持目标配置不动，不触发交易；比例计算方法待定（TBD）。黄金以现货为主（回测用 GLD，低费率可用 IAU / GLDM），原油以能源生产商为主；原油、铀和加密货币矿股均保留在同一框架中。
+*Compares spot and producer equities across commodity categories using historical data, including their relative performance across inflation regimes. Commodity allocation does no technical-analysis timing: total commodity exposure stays unchanged and only the split between spot and miners/related equities (minor) is adjusted; if that ratio cannot be calculated, the target allocation stays unchanged and no trade is triggered; the method for calculating the ratio is TBD. Gold is held mainly as spot (GLD in backtests, lower-fee IAU / GLDM otherwise) and oil mainly through energy producers; oil, uranium, and crypto miners are all kept in the same framework.*
 
 [commodities-allocation.md](commodities-allocation.md)
 
