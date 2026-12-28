@@ -230,3 +230,6 @@
 
 - [为什么买这些资产类别，为什么不是别的](why-these-asset-classes.md)  
   *Why These Asset Classes (and Not Others)*
+
+- [主动经营类项目值得做吗](active-ventures-vs-passive.md)  
+  *Active Ventures vs Passive Investing*
