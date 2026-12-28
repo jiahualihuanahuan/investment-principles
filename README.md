@@ -299,6 +299,14 @@ Black-Litterman 用贝叶斯方法把市场均衡隐含回报与投资者观点�
 
 [annual-review.md](annual-review.md)
 
+### 资产配置分档：五档风险配置
+### Asset Allocation Tiers: Five Risk Profiles
+
+把股票、债券、REIT、商品和现金的配置整理成从极保守到极进取的五档示例比例，说明各档的风险与回报、与三根柱子的衔接，以及如何按可承受回撤和近端现金流选档；附 10 年蒙特卡洛示例，个人目标比例待定。
+*Five illustrative allocation tiers across stocks, bonds, REITs, commodities and cash, from very conservative to very aggressive, covering each tier's risk-return trade-off, its link to the three pillars, and how to choose by tolerable drawdown and near-term cash needs; includes a 10-year Monte Carlo illustration, with personal target weights TBD.*
+
+[asset-allocation-tiers.md](asset-allocation-tiers.md)
+
 ### 工薪与自雇个人所得税（2026 安省与十省对比）
 ### Personal & Self-Employment Income Tax (2026 Ontario & 10 Provinces)
 
