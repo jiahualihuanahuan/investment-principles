@@ -209,3 +209,6 @@
 
 - [现金管理：原文细节](cash-management.md)  
   *Cash Management: Original Detail*
+
+- [加拿大投资账户与税务结构](canadian-account-tax-structure.md)  
+  *Canadian Investment Accounts and Tax Structure*
