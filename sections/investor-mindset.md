@@ -7,4 +7,9 @@
 完整原文见 [behavioral-finance.md](../behavioral-finance.md)。
 *Full original text: [behavioral-finance.md](../behavioral-finance.md).*
 
+---
+
+> 信息整理，不是买卖建议。
+> *Information summary, not buy/sell advice.*
+
 [返回 README](../README.md)

@@ -164,3 +164,8 @@
 仅供信息参考，不构成投资建议。数据来自公开调查与更新（主要来自 Silver Institute / Metals Focus 等），可能随修订变化。所有资产均可能亏损。过往关系与赤字观察不保证未来结果。本金存在风险。
 
 *Informational only. Not investment advice. Figures are drawn from public surveys and updates (primarily Silver Institute / Metals Focus and related analyses) and may change with revisions. All assets can lose value. Past relationships and deficit observations do not guarantee future results. Principal is at risk.*
+
+---
+
+> 信息整理，不是买卖建议。
+> *Information summary, not buy/sell advice.*

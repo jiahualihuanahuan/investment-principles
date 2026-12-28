@@ -131,3 +131,8 @@
 仅供信息参考，不构成投资建议。所有资产均可能亏损。过往关系与统计观察不保证未来结果。本金存在风险。材料中的市场讨论观点仅作逻辑参考，不代表预测或推荐。
 
 *Informational only. Not investment advice. All assets can lose value. Past relationships and statistical observations do not guarantee future results. Principal is at risk. Market discussion views from source materials are for logical reference only and do not constitute forecasts or recommendations.*
+
+---
+
+> 信息整理，不是买卖建议。
+> *Information summary, not buy/sell advice.*

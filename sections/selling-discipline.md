@@ -7,4 +7,9 @@
 完整原文见 [rebalancing.md](../rebalancing.md)。
 *Full original text: [rebalancing.md](../rebalancing.md).*
 
+---
+
+> 信息整理，不是买卖建议。
+> *Information summary, not buy/sell advice.*
+
 [返回 README](../README.md)

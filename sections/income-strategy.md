@@ -7,4 +7,9 @@
 完整原文见 [income-oriented-strategy.md](../income-oriented-strategy.md)。
 *Full original text: [income-oriented-strategy.md](../income-oriented-strategy.md).*
 
+---
+
+> 信息整理，不是买卖建议。
+> *Information summary, not buy/sell advice.*
+
 [返回 README](../README.md)

@@ -14,4 +14,9 @@
 - **留够 3–6 个月应急备用金**：用活期或高流动性工具备好 3–6 个月基本生活开支，确保只拿真正短期用不到的闲钱进场，避免生活突发状况逼你在市场低谷割肉。
   *Keep a 3–6 month emergency fund: hold enough liquid cash for essential living expenses so you only invest true spare money and are never forced to sell at a market bottom.*
 
+---
+
+> 信息整理，不是买卖建议。
+> *Information summary, not buy/sell advice.*
+
 [返回 README](../README.md)

@@ -7,4 +7,9 @@
 完整原文见 [understanding-risk.md](../understanding-risk.md)。相关尾部风险讨论见 [tail-risk.md](../tail-risk.md)。
 *Full original text: [understanding-risk.md](../understanding-risk.md). Related tail-risk discussion: [tail-risk.md](../tail-risk.md).*
 
+---
+
+> 信息整理，不是买卖建议。
+> *Information summary, not buy/sell advice.*
+
 [返回 README](../README.md)

@@ -14,4 +14,9 @@
 - **边买边再平衡（Rebalance with new cash）**：每次工资入账时，优先把新资金投向当前低配的资产类别——不用卖出、没有交易焦虑，DCA 本身就是最省心的再平衡。
   *Rebalance with new cash: direct each paycheck's contribution toward underweight asset classes first—DCA naturally keeps the portfolio aligned without forcing sales.*
 
+---
+
+> 信息整理，不是买卖建议。
+> *Information summary, not buy/sell advice.*
+
 [返回 README](../README.md)

@@ -169,4 +169,9 @@
 **最终结论：**「投资可以让你变成一个更好的人」——核心在于长期复利增长带来的确定性。当你拥有稳定、可预期的每月股息与分红收入作为底气，心态会更从容，不会因为日常小事焦虑争吵，也不会变得斤斤计较、吝啬小气，这种松弛和笃定会自然延伸到生活与人际关系里。
 *Final takeaway: "Investing makes you a better person." At the core is the certainty that comes from long-term compounding. When you have steady, predictable monthly dividends and distributions to rely on, your mindset settles—you stop arguing over small things or growing stingy, and that calm, generous outlook naturally carries over into daily life and relationships.*
 
+---
+
+> 信息整理，不是买卖建议。
+> *Information summary, not buy/sell advice.*
+
 [为什么要投资](sections/why-invest.md) · [底层信念](sections/core-beliefs.md) · [返回 README](README.md)

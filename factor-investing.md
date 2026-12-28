@@ -62,3 +62,8 @@ Fama-French 三因子模型在市场之外加入：
 
 仅供信息参考，不是投资建议。历史因子溢价不保证未来。本金存在亏损风险。
 *Informational only. Not investment advice. Historical factor premia do not guarantee future results. Principal is at risk.*
+
+---
+
+> 信息整理，不是买卖建议。
+> *Information summary, not buy/sell advice.*

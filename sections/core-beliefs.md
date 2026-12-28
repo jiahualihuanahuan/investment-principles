@@ -13,4 +13,9 @@
 完整原文见 [great-meltup-thesis.md](../great-meltup-thesis.md)。
 *Full original text: [great-meltup-thesis.md](../great-meltup-thesis.md).*
 
+---
+
+> 信息整理，不是买卖建议。
+> *Information summary, not buy/sell advice.*
+
 [返回 README](../README.md)

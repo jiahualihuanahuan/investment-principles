@@ -71,3 +71,8 @@ CAPM 提供了一个简洁的基准，帮助理解“为什么承担市场风险
 
 仅供信息参考，不是投资建议。模型是简化工具，实际回报受多种因素影响。本金存在亏损风险。
 *Informational only. Not investment advice. Models are simplifications. Principal is at risk.*
+
+---
+
+> 信息整理，不是买卖建议。
+> *Information summary, not buy/sell advice.*

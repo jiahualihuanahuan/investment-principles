@@ -232,15 +232,15 @@
 
 ### assets/commodities：两张未被引用的图片 / Two unreferenced images
 
-- `assets/commodities/dynamic_backtest_comparison.png` 与 `assets/commodities/regime_excess_returns.png`：商品笔记删除均线相关回测后，这两张图不再被任何文件引用，生成它们的代码也已从 `commodities_analysis.py` 删除。**建议删除这两张图片**；是否删除由 Jenny 决定，本次保留。
-  *`assets/commodities/dynamic_backtest_comparison.png` and `assets/commodities/regime_excess_returns.png`: after the moving-average backtests were removed from the commodities note, no file references these two images, and the code that generated them has been removed from `commodities_analysis.py`. **Proposal: delete both images.** Whether to delete them is Jenny's decision; they are kept for now.*
+- `assets/commodities/dynamic_backtest_comparison.png` 与 `assets/commodities/regime_excess_returns.png`：商品笔记删除均线相关回测后，这两张图不再被任何文件引用，生成它们的代码也已从 `commodities_analysis.py` 删除。~~**建议删除这两张图片**；是否删除由 Jenny 决定，本次保留。~~ **✅ 已解决（2026-12-28 Jenny 确认）：两张图片已删除。**
+  *`assets/commodities/dynamic_backtest_comparison.png` and `assets/commodities/regime_excess_returns.png`: after the moving-average backtests were removed from the commodities note, no file references these two images, and the code that generated them has been removed from `commodities_analysis.py`. ~~**Proposal: delete both images.** Whether to delete them is Jenny's decision; they are kept for now.~~ **✅ Resolved (Jenny, 2026-12-28): both images deleted.***
 
 ### commodities-allocation.md 与 commodities_analysis.py：商品 / Commodities
 
 - **现货与矿企/相关股票（minor）的比例计算方法：TBD**。规则已定：商品总敞口不变，只调整这一比例；比例算不出来就保持目标配置不动，不触发交易。需要 Jenny 决定比例如何计算。
   *The method for calculating the spot vs miner/related-equity (minor) ratio is TBD. The rule is settled: total commodity exposure stays unchanged and only this ratio is adjusted; if the ratio cannot be calculated, the target allocation stays unchanged and no trade is triggered. Jenny needs to decide how the ratio is calculated.*
-- **代码清理：已完成**。`commodities_analysis.py` 中的均线动态切换代码，以及生成上述两张图的代码已删除。核对发现，原脚本实际上并没有因为均线预热而丢弃样本开头的交易日（静态回测一直从每对标的的第一个共同交易日开始），因此静态样本起点保持为每对标的的第一个共同交易日，并在脚本中注明这是样本起点。在同一份下载数据上，修改前后 17 对标的的静态回测、比值和通胀周期结果完全一致；图 1 也逐字节一致。笔记中的静态数字对应截至 2026-12-24 的数据，除原油期货一对外都能复现；`CL=F` / `XLE` 的纯现货 CAGR 笔记为 3.86%，按截至 2026-12-24 的数据重算为 3.88%，差异来自数据源修订，与本次代码修改无关，笔记数字未改。
-  *Code cleanup: done. The moving-average dynamic-switching code in `commodities_analysis.py` and the code generating the two images above were removed. On inspection, the original script did not actually drop the opening trading days as a moving-average warm-up (the static backtest always started on each pair's first common trading day), so the static sample start remains each pair's first common trading day and is documented in the script as the sample start. On the same downloaded data, the static backtests, ratios and inflation-regime results for all 17 pairs are identical before and after the change, and chart 1 is byte-identical. The note's static figures correspond to data through 2026-12-24 and reproduce except for one oil-futures pair: `CL=F` / `XLE` 100% spot CAGR is 3.86% in the note but 3.88% when recomputed with data through 2026-12-24, a difference caused by source-data revision, not by this code change; the note's figures were not edited.*
+- **代码清理：已完成**。`commodities_analysis.py` 中的均线动态切换代码，以及生成上述两张图的代码已删除。核对发现，原脚本实际上并没有因为均线预热而丢弃样本开头的交易日（静态回测一直从每对标的的第一个共同交易日开始），因此静态样本起点保持为每对标的的第一个共同交易日，并在脚本中注明这是样本起点。在同一份下载数据上，修改前后 17 对标的的静态回测、比值和通胀周期结果完全一致；图 1 也逐字节一致。笔记中的静态数字对应截至 2026-12-24 的数据，除原油期货一对外都能复现；`CL=F` / `XLE` 的纯现货 CAGR 笔记为 3.86%，按截至 2026-12-24 的数据重算为 3.88%，差异来自数据源修订，与本次代码修改无关。 **✅ 已解决（2026-12-28 Jenny 确认）：笔记已改为 3.88%。**
+  *Code cleanup: done. The moving-average dynamic-switching code in `commodities_analysis.py` and the code generating the two images above were removed. On inspection, the original script did not actually drop the opening trading days as a moving-average warm-up (the static backtest always started on each pair's first common trading day), so the static sample start remains each pair's first common trading day and is documented in the script as the sample start. On the same downloaded data, the static backtests, ratios and inflation-regime results for all 17 pairs are identical before and after the change, and chart 1 is byte-identical. The note's static figures correspond to data through 2026-12-24 and reproduce except for one oil-futures pair: `CL=F` / `XLE` 100% spot CAGR is 3.86% in the note but 3.88% when recomputed with data through 2026-12-24, a difference caused by source-data revision, not by this code change. **✅ Resolved (Jenny, 2026-12-28): the note now shows 3.88%.***
 
 ### tax-aware-rebalancing.md
 
@@ -320,10 +320,15 @@
 - TBD：具体行业和品牌的实际利润率；翻新转卖的土地转让税、佣金与短期转售税务处理；示例中的实际个人税率。
   *TBD: actual margins for specific industries and brands; land transfer tax, commissions and short-term resale tax treatment for flips; actual personal tax rates in the examples.*
 
+### 页脚统一 / Footer consistency
+
+- 22 篇较早的文件原来没有统一页脚。 **✅ 已解决（2026-12-28 Jenny 确认）：已全部补上「信息整理，不是买卖建议」。**
+  *22 older files lacked the standard footer. **✅ Resolved (Jenny, 2026-12-28): the standard footer was added to all of them.***
+
 ### README.md
 
-- 按“纯目录”要求，README 中单独的“禁止技术分析”段落已删除；该规则保留在 [底层信念](sections/core-beliefs.md)，底层信念的目录摘要也写明了禁止技术分析和三个核心问题。**是否恢复 README 中的这段说明，请 Jenny 决定。**
-  *Following the pure table-of-contents instruction, the standalone "no technical analysis" paragraph in the README was removed; the rule remains in [Core Beliefs](sections/core-beliefs.md), and the core-beliefs summary line also states the ban and the three core questions. **Jenny to decide whether to restore that paragraph in the README.***
+- 按“纯目录”要求，README 中单独的“禁止技术分析”段落已删除；该规则保留在 [底层信念](sections/core-beliefs.md)，底层信念的目录摘要也写明了禁止技术分析和三个核心问题。~~**是否恢复 README 中的这段说明，请 Jenny 决定。**~~ **✅ 已解决（2026-12-28 Jenny 确认）：已恢复到 README 目录之前。**
+  *Following the pure table-of-contents instruction, the standalone "no technical analysis" paragraph in the README was removed; the rule remains in [Core Beliefs](sections/core-beliefs.md), and the core-beliefs summary line also states the ban and the three core questions. ~~**Jenny to decide whether to restore that paragraph in the README.**~~ **✅ Resolved (Jenny, 2026-12-28): restored above the README table of contents.***
 
 ---
 

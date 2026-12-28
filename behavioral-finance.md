@@ -86,4 +86,9 @@
 3. **睡一晚再决定行不行？** 真正的好机会和好策略，从不差这 24 小时。坚持简单、正确的事，时间会给你答案。
    *Can this wait until tomorrow? Good strategies never expire overnight. Keep doing simple, sound things—time will reward your patience.*
 
+---
+
+> 信息整理，不是买卖建议。
+> *Information summary, not buy/sell advice.*
+
 [熊市心态与不动原则](sections/bear-market-mindset.md) · [投资心态](sections/investor-mindset.md) · [返回 README](README.md)

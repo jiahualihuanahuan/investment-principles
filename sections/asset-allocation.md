@@ -7,4 +7,9 @@
 完整原文见 [asset-allocation.md](../asset-allocation.md)。大宗商品细节见 [commodities-allocation.md](../commodities-allocation.md)。
 *Full original text: [asset-allocation.md](../asset-allocation.md). Commodities detail: [commodities-allocation.md](../commodities-allocation.md).*
 
+---
+
+> 信息整理，不是买卖建议。
+> *Information summary, not buy/sell advice.*
+
 [返回 README](../README.md)

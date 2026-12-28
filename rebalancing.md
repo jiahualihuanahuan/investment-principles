@@ -215,4 +215,9 @@
 - **需要现金时的顺序（Order when raising cash）**：先从**短期政府债券（short-term government bonds）**取钱应急，避免在市场低点被迫急卖风险资产；之后再慢慢通过**反向 DCA（reverse DCA）**，按再平衡原则分批卖出超配（overweight / off-target）过多的资产，既补回安全垫，又顺势恢复目标配置。
   *Order when raising cash: draw from **short-term government bonds** first so you never have to fire-sell risk assets in a downturn; then gradually trim the most overweight / off-target holdings via **reverse DCA** to replenish your buffer and restore target weights.*
 
+---
+
+> 信息整理，不是买卖建议。
+> *Information summary, not buy/sell advice.*
+
 [返回章节摘要](sections/selling-discipline.md) · [返回 README](README.md)

@@ -1,5 +1,8 @@
 # 投资原则 / Investment Principles
 
+**禁止技术分析**：本笔记不包含技术分析内容；框架的长期核心是三个问题：（1）敞口（exposure）——目标配置与实际偏离；（2）现金储备是否充足；（3）风险资产能否跑赢通胀。见 [sections/core-beliefs.md](sections/core-beliefs.md)。
+*No technical analysis: these notes contain no technical-analysis content. The framework's long-term core is three questions: (1) exposure—target allocation versus actual drift; (2) whether the cash reserve is sufficient; (3) whether risk assets can beat inflation. See [sections/core-beliefs.md](sections/core-beliefs.md).*
+
 ## 核心章节 / Core Sections
 
 ### 一、为什么要投资 / Why Invest

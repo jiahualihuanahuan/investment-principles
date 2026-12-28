@@ -56,3 +56,8 @@
 
 仅供信息参考，不是投资建议。极端事件无法可靠预测。本金存在亏损风险。
 *Informational only. Not investment advice. Extreme events cannot be reliably predicted. Principal is at risk.*
+
+---
+
+> 信息整理，不是买卖建议。
+> *Information summary, not buy/sell advice.*

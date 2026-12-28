@@ -15,4 +15,9 @@
 5. **按规则再平衡，其余时间不动**：默认每季度检查一次；某类资产相对目标权重偏离达到 **10 个绝对百分点**（每日可交易的流动资产）或 **20 个绝对百分点**（私募 / 非流动资产）时，恢复目标权重，并优先用新资金和分配补低配资产。其余时间少盯盘，把精力留给生活与事业。详见 [rebalancing.md](../rebalancing.md)。
    *Rebalance by rule, otherwise stay put: review quarterly by default; restore target weights when an asset drifts **10 absolute percentage points** (liquid, daily-tradable assets) or **20 absolute percentage points** (private / illiquid assets) from target, using new cash and distributions to top up underweight assets first. Otherwise tune out the noise and focus on life and career. See [rebalancing.md](../rebalancing.md).*
 
+---
+
+> 信息整理，不是买卖建议。
+> *Information summary, not buy/sell advice.*
+
 [返回 README](../README.md)
