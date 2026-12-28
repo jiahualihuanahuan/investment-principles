@@ -218,3 +218,6 @@
 
 - [退休后账户提取顺序：终身税负平滑](retirement-withdrawal-sequence.md)  
   *Retirement Withdrawal Sequence: Lifetime Tax Smoothing*
+
+- [遗产规划与受益人指定](estate-beneficiary.md)  
+  *Estate Planning and Beneficiary Designations*
