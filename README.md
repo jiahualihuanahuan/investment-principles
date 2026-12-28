@@ -291,6 +291,14 @@ Black-Litterman 用贝叶斯方法把市场均衡隐含回报与投资者观点�
 
 [cost-of-ownership.md](cost-of-ownership.md)
 
+### 年度回顾：每年 12 月底检查一次资产配置
+### Annual Review: Check the Asset Allocation Once a Year, at the End of December
+
+资产配置是最重要的单一决策，因此每年 12 月底做一次结构化回顾：组合年度回报与各类资产单一指数对比、夏普比率、有效前沿检查，以及三根柱子（配置偏离、现金储备、风险资产能否跑赢通胀），并附 Python 示例和一页回顾模板；只调整敞口比例，不做技术分析择时。
+*Asset allocation is the single most important decision, so a structured review is done at the end of each December: the portfolio's annual return versus single-index benchmarks, the Sharpe ratio, an efficient-frontier check, and the three pillars (allocation drift, cash reserve, and whether risk assets beat inflation), with a Python example and a one-page review template; only exposure weights are adjusted, with no technical-analysis timing.*
+
+[annual-review.md](annual-review.md)
+
 ---
 
 信息整理，不是买卖建议。
