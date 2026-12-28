@@ -212,3 +212,6 @@
 
 - [加拿大投资账户与税务结构](canadian-account-tax-structure.md)  
   *Canadian Investment Accounts and Tax Structure*
+
+- [税务意识再平衡：执行逻辑](tax-aware-rebalancing.md)  
+  *Tax-Aware Rebalancing: Execution Logic*
