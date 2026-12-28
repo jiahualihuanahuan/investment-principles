@@ -227,3 +227,6 @@
 
 - [回报顺序风险：退休提款期的顺序本身就是风险](sequence-of-returns-risk.md)  
   *Sequence of Returns Risk: In Retirement, the Order Itself Is a Risk*
+
+- [为什么买这些资产类别，为什么不是别的](why-these-asset-classes.md)  
+  *Why These Asset Classes (and Not Others)*
