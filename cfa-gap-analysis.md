@@ -214,6 +214,117 @@
 
 参考 / References：[底层信念](sections/core-beliefs.md)、[行为金融学](behavioral-finance.md)、[投资政策声明](investment-policy-statement.md)、[年度回顾](annual-review.md)、[资产配置分档](asset-allocation-tiers.md)、[回报顺序风险](sequence-of-returns-risk.md)、[退休后账户提取顺序](retirement-withdrawal-sequence.md)、[加拿大投资账户与税务结构](canadian-account-tax-structure.md)、[货币风险](currency-risk.md)、[尾部风险与极端事件](tail-risk.md)；CFA Institute Learning Outcome Statements（Level I Portfolio Management 2023；Level I Quantitative Methods、Ethical and Professional Standards 2025；Level II Portfolio Management 2024/2025）。
 
+## 七、待讨论问题 / Open Questions
+
+> 2026-12-28 整体收尾时汇总。以下是全仓库仍未解决、需要 Jenny 下次讨论决定的事项，按文件分组。能直接修正的问题已在本次修正；这里只列需要 Jenny 决定或补充的内容。决定之后，请在对应文件中更新，并在本节划掉该项。
+> *Compiled during the 2026-12-28 overall wrap-up. These are the unresolved items across the repository that Jenny needs to decide in the next discussion, grouped by file. Issues that could be fixed directly were fixed in this pass; only items needing Jenny's decision or input are listed here. Once decided, update the relevant file and strike the item through in this section.*
+
+### annual-review.md：8 个待定参数 / 8 TBD parameters
+
+1. **总回报口径**：年度总回报用时间加权回报还是资金加权回报？/ Total-return basis: time-weighted or money-weighted?
+2. **对比基准**：与哪些单一指数对比，具体代码和币种（加元或美元）？/ Benchmarks: which single indexes, with which tickers and currency (CAD or USD)?
+3. **无风险利率**：夏普比率用 GIC 利率还是短期国债（国库券）收益率，期限多长？/ Risk-free rate: GIC or T-bill yield, and which term?
+4. **波动率窗口**：夏普比率的波动率用本年度 12 个月的月度回报，还是更长窗口？/ Volatility window for the Sharpe ratio: the year's 12 monthly returns, or a longer window?
+5. **有效前沿检查**：历史窗口多长，预期回报用什么方法估计？/ Efficient-frontier check: how long a historical window, and which expected-return method?
+6. **“明显偏离”标准**：当前配置偏离前沿多少才算“明显偏离”（例如波动率或夏普比率差距）？/ "Clearly off" threshold: how far from the frontier counts as clearly off (e.g. a volatility or Sharpe gap)?
+7. **CPI 序列**：判断跑赢通胀用哪一个 CPI 序列（例如加拿大 CPI 总指数）？/ CPI series: which series is used to judge beating inflation (e.g. Canada all-items CPI)?
+8. **跑赢通胀的判断层面**：按组合整体还是逐类资产判断，看一年还是多年？/ Beating inflation: judged at portfolio or asset-class level, over one year or several?
+
+### assets/commodities：两张未被引用的图片 / Two unreferenced images
+
+- `assets/commodities/dynamic_backtest_comparison.png` 与 `assets/commodities/regime_excess_returns.png`：商品笔记删除均线相关回测后，这两张图不再被任何文件引用，生成它们的代码也已从 `commodities_analysis.py` 删除。**建议删除这两张图片**；是否删除由 Jenny 决定，本次保留。
+  *`assets/commodities/dynamic_backtest_comparison.png` and `assets/commodities/regime_excess_returns.png`: after the moving-average backtests were removed from the commodities note, no file references these two images, and the code that generated them has been removed from `commodities_analysis.py`. **Proposal: delete both images.** Whether to delete them is Jenny's decision; they are kept for now.*
+
+### commodities-allocation.md 与 commodities_analysis.py：商品 / Commodities
+
+- **现货与矿企/相关股票（minor）的比例计算方法：TBD**。规则已定：商品总敞口不变，只调整这一比例；比例算不出来就保持目标配置不动，不触发交易。需要 Jenny 决定比例如何计算。
+  *The method for calculating the spot vs miner/related-equity (minor) ratio is TBD. The rule is settled: total commodity exposure stays unchanged and only this ratio is adjusted; if the ratio cannot be calculated, the target allocation stays unchanged and no trade is triggered. Jenny needs to decide how the ratio is calculated.*
+- **代码清理：已完成**。`commodities_analysis.py` 中的均线动态切换代码，以及生成上述两张图的代码已删除。核对发现，原脚本实际上并没有因为均线预热而丢弃样本开头的交易日（静态回测一直从每对标的的第一个共同交易日开始），因此静态样本起点保持为每对标的的第一个共同交易日，并在脚本中注明这是样本起点。在同一份下载数据上，修改前后 17 对标的的静态回测、比值和通胀周期结果完全一致；图 1 也逐字节一致。笔记中的静态数字对应截至 2026-12-24 的数据，除原油期货一对外都能复现；`CL=F` / `XLE` 的纯现货 CAGR 笔记为 3.86%，按截至 2026-12-24 的数据重算为 3.88%，差异来自数据源修订，与本次代码修改无关，笔记数字未改。
+  *Code cleanup: done. The moving-average dynamic-switching code in `commodities_analysis.py` and the code generating the two images above were removed. On inspection, the original script did not actually drop the opening trading days as a moving-average warm-up (the static backtest always started on each pair's first common trading day), so the static sample start remains each pair's first common trading day and is documented in the script as the sample start. On the same downloaded data, the static backtests, ratios and inflation-regime results for all 17 pairs are identical before and after the change, and chart 1 is byte-identical. The note's static figures correspond to data through 2026-12-24 and reproduce except for one oil-futures pair: `CL=F` / `XLE` 100% spot CAGR is 3.86% in the note but 3.88% when recomputed with data through 2026-12-24, a difference caused by source-data revision, not by this code change; the note's figures were not edited.*
+
+### tax-aware-rebalancing.md
+
+- **“optimizer” 的含义待 Jenny 答复**。这个词没有出现在文件中，来自之前的讨论；需要 Jenny 说明它指什么（例如某种优化计算或工具），再决定是否写入文件。
+  *What "optimizer" means is pending Jenny's answer. The word does not appear in the file; it came up in an earlier discussion. Jenny needs to say what it refers to (for example some optimization calculation or tool) before deciding whether it belongs in the file.*
+- 文件内 TBD：卖出各步骤的排序权重、最小交易金额、部分再平衡边界；同一资产在不同账户的落位冲突如何取舍；溢出顺序与各账户权重；TFSA 内的最大换手频率或最短持有期。
+  *TBDs in the file: ordering weights among selling steps, minimum trade size, partial-rebalancing boundaries; tie-breaking when the same asset fits several accounts; overflow order and account weights; maximum turnover frequency or minimum holding period inside the TFSA.*
+
+### asset-allocation-tiers.md
+
+- **个人目标比例：TBD**。五档比例只是示例；需要 Jenny 决定自己的档位、个人目标比例和可承受回撤上限。
+  *Personal target weights: TBD. The five tiers are illustrative; Jenny needs to choose her tier, personal target weights and maximum tolerable drawdown.*
+
+### estate-planning-canada.md
+
+- **遗嘱信托费用：TBD**（设立、每年 T3 申报、法律与会计费用）；Alter Ego Trust 的设立和持续费用：TBD；年金能否与遗嘱信托配合持有：TBD；Alter Ego Trust 设立人与信托的居民身份等条件：TBD。
+  *Testamentary trust costs: TBD (setup, annual T3 filing, legal and accounting fees); Alter Ego Trust setup and ongoing costs: TBD; whether the annuity can be coordinated with a testamentary trust: TBD; residency and other conditions for the Alter Ego Trust settlor and trust: TBD.*
+
+### investment-policy-statement.md
+
+- 模板中的 `[TBD]` 占位符待 Jenny 填写：选定档位；股票、债券、REIT、商品、组合内现金的目标比例与允许区间；投资范围中的其他项、单一个股/行业上限、费率上限、杠杆上限；组合外应急储备、未来 1–3 年大额支出、退休现金流缓冲；各账户用途；对冲/不对冲比例；时间与精力边界；其他特殊约束；修订冷却期。
+  *The `[TBD]` placeholders in the template are for Jenny to fill in: chosen tier; target weights and ranges for equities, bonds, REITs, commodities and in-portfolio cash; other universe items, single-stock/sector limit, fee ceiling, leverage limit; emergency reserve outside the portfolio, large expenses in the next 1–3 years, retirement cash-flow buffer; use of each account; hedged/unhedged split; time and energy limits; other unique constraints; amendment cooling-off period.*
+- 第六节待定事项：个人回报目标、相对基准构成、实际回报目标与 CPI 序列；最大可接受回撤、波动率上限、压力测试情景与幅度；个人目标配置比例、集中上限、费率上限、杠杆上限；问卷评分区间与能力/意愿分组方式；修订冷却期长度。
+  *Section 6 open items: personal return objective, benchmark composition, real-return target and CPI series; maximum tolerable drawdown, volatility ceiling, stress scenarios and magnitudes; personal target weights, concentration, fee and leverage limits; questionnaire score ranges and ability/willingness grouping; length of the amendment cooling-off period.*
+
+### efficient-frontier-multi-asset.md
+
+1. **数据源**：黄金、白银用 GLD/SLV 还是期货 GC=F/SI=F；全球股票用 URTH 还是 VT。/ Data sources: GLD/SLV or futures GC=F/SI=F for gold and silver; URTH or VT for global equities.
+2. **样本期**：主样本（2014-10 至 2026-11）与较长样本的起止是否合适，是否加入更多样本期。/ Sample windows: whether the start and end of the main window (2014-10 to 2026-11) and the longer window are appropriate, and whether to add more windows.
+3. **频率**：月度还是年度。/ Frequency: monthly or annual.
+4. **期望回报**：算术平均还是几何回报。/ Expected return: arithmetic or geometric.
+5. **无风险利率**：用 TB3MS 还是其他短期国债序列。/ Risk-free rate: TB3MS or another T-bill series.
+6. **国库券是否进入多资产宇宙**：本文为了让 10% 波动率目标可行而纳入国库券；不含国库券时，风险资产的最小方差波动率为 10.26%。/ Whether T-bills belong in the multi-asset universe: they were included so the 10% volatility target is feasible; without them, the risky-only minimum-variance volatility is 10.26%.
+7. **单一资产权重上限**：是否设置，设多少（文中 20% 仅为示意）。/ Single-asset weight cap: whether to set one, and at what level (20% in the note is illustrative).
+8. **是否纳入比特币**。/ Whether to include Bitcoin.
+9. **回报币种**：美元还是加元（本文把 XIC.TO 用 CADUSD=X 换成美元）。/ Return currency: USD or CAD (XIC.TO was converted to USD with CADUSD=X).
+10. **股债对比的债券代理**：AGG 还是其他综合债券指数。/ Bond proxy for the stock+bond comparison: AGG or another aggregate bond index.
+11. **波动率目标**：是否维持 10% / 15% / 20% / 25%。/ Whether the volatility targets stay at 10% / 15% / 20% / 25%.
+
+### currency-risk.md
+
+- TBD：当前持仓是否已按 50/50 执行，以及该比例适用于哪些资产类别；具体某只 ETF 是否对冲；对冲的利差成本与跟踪误差；债券仓位是否也套用 50/50；各券商直接换汇点差、Norbert's Gambit 费用与所需天数、IBKR 等低点差换汇费率；平均汇率的具体适用情形。
+  *TBD: whether current holdings already implement 50/50 and which asset classes it applies to; whether a specific ETF is hedged; hedging differential costs and tracking error; whether bonds also use 50/50; broker conversion spreads, Norbert's Gambit fees and timing, low-spread conversion fees such as IBKR; when average exchange rates apply.*
+
+### retirement-withdrawal-sequence.md
+
+- TBD：目标低税档的具体选择；RRSP/RRIF 多出的税后资金去向；TFSA 不足时的处理顺序；RRSP 提款预扣税率；CPP 与 OAS 开始领取年龄及配合方式；RRIF 各年龄最低提取比例；OAS 回收起征点、比例与上限；GIS 门槛；资本利得纳入率；目标函数、约束权重、税档指数化与求解器；联邦与安省税档、基本免税额。
+  *TBD: choice of target low tax bracket; destination of surplus after-tax RRSP/RRIF withdrawals; order when the TFSA is insufficient; RRSP withholding rates; CPP and OAS start ages and coordination; RRIF minimum percentages by age; OAS clawback threshold, rate and ceiling; GIS thresholds; capital gains inclusion rate; objective function, constraint weights, bracket indexation and solver; federal and Ontario brackets, basic personal amount.*
+
+### sequence-of-returns-risk.md
+
+- TBD：covered call 相对指数的回撤差异；Jenny 的必须开支金额与组合分配水平；现金垫放在哪类产品、补回的触发条件；与退休提取税务顺序的衔接规则；当前国库券收益率与通胀率。
+  *TBD: drawdown difference of covered calls versus the index; Jenny's essential spending and portfolio distributions; which product holds the cash buffer and what triggers refilling it; coordination with the retirement withdrawal tax sequence; current T-bill yield and inflation rate.*
+
+### canadian-account-tax-structure.md
+
+- TBD：超额供款处罚比例；RRSP 提款预扣档；FHSA 参与期限与转 RRSP 细节；2026 年 Additional CESG 收入门槛；RESP 本金退回规则；2026 年资本利得纳入率是否维持 50%；资本损失抵扣与结转；联邦股息税收抵免比例；FHSA、RESP 的协定边缘情形；加拿大上市 ETF 持有美国 ETF 的多层预扣；借款利息扣除的个案适用；其他证券保证金与维持保证金；外国税收抵免能否完全抵掉预扣；具体 ETF 的分配构成。
+  *TBD: over-contribution penalty; RRSP withholding tiers; FHSA participation period and RRSP transfer details; 2026 Additional CESG income thresholds; RESP contribution-refund rules; whether the 2026 capital gains inclusion rate stays at 50%; capital-loss deduction and carry rules; federal dividend tax credit rate; FHSA/RESP treaty edge cases; multi-layer withholding when a Canadian-listed ETF holds US ETFs; case-by-case interest deductibility; margin on other securities and maintenance margin; whether the foreign tax credit fully offsets withholding; distribution composition of specific ETFs.*
+
+### estate-beneficiary.md
+
+- TBD：配偶 TFSA 豁免供款的表格、期限与条件；受扶养子女/孙子女的认定与滚存条件；RRSP/RRIF 去世后至分配前价值变化的计税；遗产与受益人税负错配的具体条款；FHSA 配偶承接与非配偶受益人处理；RESP 继任供款人细则；视同出售滚存的条件与例外；安省遗产管理税门槛、税率与计算；成年子女联名账户的税务处理；具体法律适用（需咨询安省遗产律师）。
+  *TBD: forms, deadlines and conditions for a spouse's TFSA exempt contribution; criteria and rollover conditions for dependent children/grandchildren; taxation of RRSP/RRIF value changes between death and distribution; provisions on estate/beneficiary tax mismatch; FHSA spouse succession and non-spouse beneficiaries; RESP successor subscriber details; conditions and exceptions for deemed-disposition rollover; Ontario estate administration tax threshold, rates and calculation; tax treatment of joint accounts with adult children; specific legal application (consult an Ontario estate lawyer).*
+
+### cost-of-ownership.md
+
+- TBD：律师费、产权保险、验房报价，新房 HST、交割调整、登记与搬家费；当前房贷利率；公寓管理费；出租房资本利得纳入率是否维持 50%；车辆注册等实际费用；2026 年豪车奢侈品税是否适用及门槛；二手车贬值；保险、燃油、保养实际报价；出售房屋费用与 ETF 出售税款；十年交通便利的价值。
+  *TBD: legal fees, title insurance, inspection quotes, new-home HST, closing adjustments, registration and moving costs; current mortgage rates; condo fees; whether the rental capital gains inclusion rate stays at 50%; actual vehicle registration fees; whether the 2026 luxury car tax applies and its threshold; used-car depreciation; actual insurance, fuel and maintenance quotes; home selling costs and ETF sale taxes; value of ten years of transportation.*
+
+### personal-and-self-employment-tax.md
+
+- TBD：车辆费用记录要求与当年限额；CCA 各类别 2026 年折旧率；十省中位收入有效税率（口径也需确定）；雇主 RRSP/养老金匹配金额。
+  *TBD: vehicle-expense record rules and current limits; 2026 CCA rates by class; median-income effective tax rates for ten provinces (the definition also needs settling); employer RRSP/pension matching amounts.*
+
+### active-ventures-vs-passive.md
+
+- TBD：具体行业和品牌的实际利润率；翻新转卖的土地转让税、佣金与短期转售税务处理；示例中的实际个人税率。
+  *TBD: actual margins for specific industries and brands; land transfer tax, commissions and short-term resale tax treatment for flips; actual personal tax rates in the examples.*
+
+### README.md
+
+- 按“纯目录”要求，README 中单独的“禁止技术分析”段落已删除；该规则保留在 [底层信念](sections/core-beliefs.md)，底层信念的目录摘要也写明了禁止技术分析和三个核心问题。**是否恢复 README 中的这段说明，请 Jenny 决定。**
+  *Following the pure table-of-contents instruction, the standalone "no technical analysis" paragraph in the README was removed; the rule remains in [Core Beliefs](sections/core-beliefs.md), and the core-beliefs summary line also states the ban and the three core questions. **Jenny to decide whether to restore that paragraph in the README.***
+
 ---
 
 > 信息整理，不是买卖建议。
