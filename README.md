@@ -315,6 +315,14 @@ Black-Litterman 用贝叶斯方法把市场均衡隐含回报与投资者观点�
 
 [personal-and-self-employment-tax.md](personal-and-self-employment-tax.md)
 
+### 加拿大遗产规划：三代传承与税务
+### Canadian Estate Planning: Multi-Generational Transfer and Tax
+
+安省无遗嘱继承规则、遗产认证税（EAT）、受益人指定、生前赠与的税务归属、遗嘱信托与 Alter Ego Trust，并用 $1M 遗产示例比较无规划、受益人指定和给受扶养子女的 RRSP 年金等方案的税后结果；与 estate-beneficiary.md 分工互补，不确定项标 TBD。
+*Ontario intestacy rules, Estate Administration Tax, beneficiary designations, attribution rules for lifetime gifts, testamentary and alter ego trusts, plus a $1M estate example comparing no planning, beneficiary designations and an RRSP annuity for a dependent child; complements estate-beneficiary.md, with uncertain items marked TBD.*
+
+[estate-planning-canada.md](estate-planning-canada.md)
+
 ---
 
 信息整理，不是买卖建议。
