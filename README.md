@@ -215,3 +215,6 @@
 
 - [税务意识再平衡：执行逻辑](tax-aware-rebalancing.md)  
   *Tax-Aware Rebalancing: Execution Logic*
+
+- [退休后账户提取顺序：终身税负平滑](retirement-withdrawal-sequence.md)  
+  *Retirement Withdrawal Sequence: Lifetime Tax Smoothing*
